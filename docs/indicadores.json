@@ -1,6 +1,6 @@
 {
     "versao": 1,
-    "gerado_em": "2026-11-29T12:38:23Z",
+    "gerado_em": "2026-11-29T20:54:57Z",
     "origem": "Calculado",
     "quantidade": 415,
     "dados": {
@@ -596,6 +596,14 @@
             "dividendos_12m": 0.89884,
             "dy_12m": 21.4
         },
+        "DAYM11": {
+            "preco": 3.99,
+            "tipo": null,
+            "segmento": null,
+            "ultimo_dividendo": 0.037,
+            "dividendos_12m": 0.44,
+            "dy_12m": 11.03
+        },
         "ASRF11": {
             "preco": 12290.0,
             "tipo": null,
@@ -1131,14 +1139,6 @@
             "ultimo_dividendo": 1.0,
             "dividendos_12m": 12.8,
             "dy_12m": 16.49
-        },
-        "RBRP11": {
-            "preco": 48.88,
-            "tipo": null,
-            "segmento": null,
-            "ultimo_dividendo": 0.35,
-            "dividendos_12m": 4.6,
-            "dy_12m": 9.41
         },
         "FPNG11": {
             "preco": 339.99,

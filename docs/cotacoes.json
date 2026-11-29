@@ -1,6 +1,6 @@
 {
     "versao": 1,
-    "gerado_em": "2026-11-29T12:37:23Z",
+    "gerado_em": "2026-11-29T20:53:52Z",
     "origem": "Yahoo Finance",
     "data_pregao": "2026-11-27",
     "estatisticas": {
@@ -231,6 +231,9 @@
         "DAMA11": {
             "preco": 4.2
         },
+        "DAYM11": {
+            "preco": 3.99
+        },
         "ASRF11": {
             "preco": 12290.0
         },
@@ -431,9 +434,6 @@
         },
         "RBRY11": {
             "preco": 77.62
-        },
-        "RBRP11": {
-            "preco": 48.88
         },
         "FPNG11": {
             "preco": 339.99
@@ -1365,10 +1365,6 @@
             "motivo": "Sem dados no Yahoo Finance"
         },
         {
-            "ticker": "DAYM11",
-            "motivo": "Sem dados no Yahoo Finance"
-        },
-        {
             "ticker": "DLMT11",
             "motivo": "Sem dados no Yahoo Finance"
         },
@@ -1402,6 +1398,10 @@
         },
         {
             "ticker": "LOTS11",
+            "motivo": "Sem dados no Yahoo Finance"
+        },
+        {
+            "ticker": "RBRP11",
             "motivo": "Sem dados no Yahoo Finance"
         },
         {

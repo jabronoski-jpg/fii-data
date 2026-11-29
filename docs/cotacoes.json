@@ -1,6 +1,6 @@
 {
     "versao": 1,
-    "gerado_em": "2026-11-29T03:42:47Z",
+    "gerado_em": "2026-11-29T12:37:23Z",
     "origem": "Yahoo Finance",
     "data_pregao": "2026-11-27",
     "estatisticas": {
@@ -230,9 +230,6 @@
         },
         "DAMA11": {
             "preco": 4.2
-        },
-        "DAYM11": {
-            "preco": 3.99
         },
         "ASRF11": {
             "preco": 12290.0
@@ -560,6 +557,9 @@
         },
         "HCTR11": {
             "preco": 9.62
+        },
+        "HCST11": {
+            "preco": 38.56
         },
         "HAAA11": {
             "preco": 55.0
@@ -1365,6 +1365,10 @@
             "motivo": "Sem dados no Yahoo Finance"
         },
         {
+            "ticker": "DAYM11",
+            "motivo": "Sem dados no Yahoo Finance"
+        },
+        {
             "ticker": "DLMT11",
             "motivo": "Sem dados no Yahoo Finance"
         },
@@ -1434,10 +1438,6 @@
         },
         {
             "ticker": "HCTB11",
-            "motivo": "Sem dados no Yahoo Finance"
-        },
-        {
-            "ticker": "HCST11",
             "motivo": "Sem dados no Yahoo Finance"
         },
         {

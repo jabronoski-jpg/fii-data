@@ -1,12 +1,12 @@
 {
     "versao": 1,
-    "gerado_em": "2026-11-29T20:53:52Z",
+    "gerado_em": "2026-11-30T02:20:49Z",
     "origem": "Yahoo Finance",
     "data_pregao": "2026-11-27",
     "estatisticas": {
         "consultados": 532,
-        "com_cotacao": 415,
-        "sem_cotacao": 117
+        "com_cotacao": 416,
+        "sem_cotacao": 116
     },
     "dados": {
         "ADSH11": {
@@ -434,6 +434,9 @@
         },
         "RBRY11": {
             "preco": 77.62
+        },
+        "RBRP11": {
+            "preco": 48.88
         },
         "FPNG11": {
             "preco": 339.99
@@ -1398,10 +1401,6 @@
         },
         {
             "ticker": "LOTS11",
-            "motivo": "Sem dados no Yahoo Finance"
-        },
-        {
-            "ticker": "RBRP11",
             "motivo": "Sem dados no Yahoo Finance"
         },
         {

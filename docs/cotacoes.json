@@ -1,8 +1,8 @@
 {
     "versao": 1,
-    "gerado_em": "2026-12-01T01:17:45Z",
+    "gerado_em": "2026-12-01T17:40:53Z",
     "origem": "Yahoo Finance",
-    "data_pregao": "2026-11-30",
+    "data_pregao": "2026-12-01",
     "estatisticas": {
         "consultados": 531,
         "com_cotacao": 416,
@@ -10,22 +10,22 @@
     },
     "dados": {
         "ADSH11": {
-            "preco": 10.6
+            "preco": 10.3
         },
         "AFHI11": {
-            "preco": 93.01
+            "preco": 92.55
         },
         "AFHF11": {
-            "preco": 9.97
+            "preco": 9.98
         },
         "AJFI11": {
-            "preco": 8.26
+            "preco": 8.3
         },
         "ALZC11": {
-            "preco": 6.45
+            "preco": 6.42
         },
         "ALZR11": {
-            "preco": 9.93
+            "preco": 9.91
         },
         "AURB11": {
             "preco": 88.08
@@ -34,13 +34,13 @@
             "preco": 99.0
         },
         "AIEC11": {
-            "preco": 73.0
+            "preco": 72.49
         },
         "AVUR11": {
             "preco": 88.19
         },
         "AROA11": {
-            "preco": 1.16
+            "preco": 1.15
         },
         "EIRA11": {
             "preco": 104.6
@@ -49,31 +49,31 @@
             "preco": 1.0
         },
         "ARTE11": {
-            "preco": 5.82
+            "preco": 5.94
         },
         "ARXD11": {
-            "preco": 6.82
+            "preco": 6.83
         },
         "AZPL11": {
             "preco": 7.59
         },
         "BCRI11": {
-            "preco": 49.0
+            "preco": 47.01
         },
         "BNFS11": {
-            "preco": 34.32
+            "preco": 33.86
         },
         "BTML11": {
             "preco": 111.28
         },
         "BBFO11": {
-            "preco": 61.85
+            "preco": 59.68
         },
         "BBIG11": {
-            "preco": 5.36
+            "preco": 5.24
         },
         "BBRC11": {
-            "preco": 102.89
+            "preco": 102.29
         },
         "BFCC11": {
             "preco": 105.48
@@ -85,13 +85,13 @@
             "preco": 7.83
         },
         "BLMG11": {
-            "preco": 26.99
+            "preco": 27.14
         },
         "BMLC11": {
             "preco": 100.04
         },
         "BCIA11": {
-            "preco": 82.35
+            "preco": 80.6
         },
         "BVAR11": {
             "preco": 1144.33
@@ -100,16 +100,16 @@
             "preco": 5.5
         },
         "FATN11": {
-            "preco": 80.02
+            "preco": 79.51
         },
         "BRCO11": {
-            "preco": 108.08
+            "preco": 106.62
         },
         "BICE11": {
             "preco": 405.21
         },
         "BIME11": {
-            "preco": 4.35
+            "preco": 4.36
         },
         "BRIP11": {
             "preco": 361.0
@@ -121,31 +121,31 @@
             "preco": 1000.0
         },
         "BROF11": {
-            "preco": 54.89
+            "preco": 55.45
         },
         "LLAO11": {
             "preco": 57.2
         },
         "BTHI11": {
-            "preco": 44.5
+            "preco": 44.49
         },
         "BRCR11": {
-            "preco": 43.55
+            "preco": 39.43
         },
         "BTCI11": {
-            "preco": 8.54
+            "preco": 8.13
         },
         "BTLG11": {
-            "preco": 98.0
+            "preco": 97.79
         },
         "BTHF11": {
-            "preco": 8.44
+            "preco": 8.11
         },
         "BTRU11": {
-            "preco": 83.55
+            "preco": 82.0
         },
         "BPML11": {
-            "preco": 92.89
+            "preco": 89.22
         },
         "BTWR11": {
             "preco": 92.49
@@ -154,52 +154,52 @@
             "preco": 109.15
         },
         "CXCO11": {
-            "preco": 74.78
+            "preco": 73.33
         },
         "CRFF11": {
-            "preco": 63.39
+            "preco": 63.32
         },
         "CXRI11": {
-            "preco": 64.94
+            "preco": 61.73
         },
         "CCME11": {
-            "preco": 8.86
+            "preco": 8.79
         },
         "KONG11": {
             "preco": 101.0
         },
         "CPUR11": {
-            "preco": 10.29
+            "preco": 10.3
         },
         "CPLG11": {
-            "preco": 11.0
+            "preco": 10.97
         },
         "CPOF11": {
-            "preco": 119.0
+            "preco": 120.0
         },
         "CPTS11": {
-            "preco": 7.04
+            "preco": 6.99
         },
         "CPSH11": {
-            "preco": 9.76
+            "preco": 9.57
         },
         "CACR11": {
-            "preco": 9.11
+            "preco": 9.25
         },
         "CBOP11": {
-            "preco": 27.49
+            "preco": 27.94
         },
         "BLCA11": {
             "preco": 93.73
         },
         "CNES11": {
-            "preco": 1.64
+            "preco": 1.62
         },
         "CTXT11": {
             "preco": 4.11
         },
         "CENU11": {
-            "preco": 90.0
+            "preco": 100.0
         },
         "CFII11": {
             "preco": 365.0
@@ -214,16 +214,16 @@
             "preco": 110.0
         },
         "CLIN11": {
-            "preco": 84.9
+            "preco": 83.57
         },
         "RENV11": {
-            "preco": 5.28
+            "preco": 5.45
         },
         "IBCR11": {
-            "preco": 32.58
+            "preco": 32.5
         },
         "CYCR11": {
-            "preco": 8.3
+            "preco": 8.09
         },
         "CYLD11": {
             "preco": 120.0
@@ -232,7 +232,7 @@
             "preco": 4.3
         },
         "DAYM11": {
-            "preco": 3.95
+            "preco": 3.94
         },
         "ASRF11": {
             "preco": 12290.0
@@ -241,7 +241,7 @@
             "preco": 4.9
         },
         "DEVA11": {
-            "preco": 14.17
+            "preco": 14.25
         },
         "DAMT11": {
             "preco": 11.5
@@ -256,19 +256,19 @@
             "preco": 805.0
         },
         "EMET11": {
-            "preco": 9.0
+            "preco": 9.41
         },
         "EGYR11": {
             "preco": 2.98
         },
         "EQIR11": {
-            "preco": 7.95
+            "preco": 7.98
         },
         "ERCR11": {
             "preco": 5008.34
         },
         "ERPA11": {
-            "preco": 140.0
+            "preco": 125.0
         },
         "KEVE11": {
             "preco": 525.0
@@ -277,25 +277,25 @@
             "preco": 9.45
         },
         "FLCR11": {
-            "preco": 90.49
+            "preco": 90.0
         },
         "VRTA11": {
-            "preco": 68.31
+            "preco": 65.42
         },
         "VRTM11": {
-            "preco": 5.96
+            "preco": 5.3
         },
         "FLMA11": {
-            "preco": 149.35
+            "preco": 148.76
         },
         "EGDB11": {
-            "preco": 1321.75
+            "preco": 1320.59
         },
         "ELDO11": {
             "preco": 928.55
         },
         "EURO11": {
-            "preco": 304.99
+            "preco": 301.85
         },
         "HYPI11": {
             "preco": 181.5
@@ -304,52 +304,52 @@
             "preco": 145.45
         },
         "FIIB11": {
-            "preco": 434.96
+            "preco": 424.99
         },
         "FMOF11": {
-            "preco": 19.97
+            "preco": 19.98
         },
         "ALMI11": {
             "preco": 610.0
         },
         "KFOF11": {
-            "preco": 76.0
+            "preco": 74.59
         },
         "DVFF11": {
-            "preco": 5.05
+            "preco": 5.11
         },
         "ANCR11": {
             "preco": 200.0
         },
         "FAED11": {
-            "preco": 153.41
+            "preco": 153.09
         },
         "FCFL11": {
-            "preco": 115.5
+            "preco": 115.0
         },
         "CEOC11": {
-            "preco": 40.44
+            "preco": 39.02
         },
         "FAMB11": {
             "preco": 710.0
         },
         "EDGA11": {
-            "preco": 12.64
+            "preco": 12.97
         },
         "FYTO11": {
-            "preco": 7.42
+            "preco": 7.32
         },
         "HCRI11": {
-            "preco": 268.59
+            "preco": 273.89
         },
         "NSLU11": {
-            "preco": 186.0
+            "preco": 182.01
         },
         "MAXR11": {
-            "preco": 55.68
+            "preco": 55.65
         },
         "PQDP11": {
-            "preco": 2391.19
+            "preco": 2390.15
         },
         "RBRR11": {
             "preco": 63.0
@@ -361,10 +361,10 @@
             "preco": 86.0
         },
         "RECR11": {
-            "preco": 70.5
+            "preco": 70.18
         },
         "RECT11": {
-            "preco": 32.2
+            "preco": 32.51
         },
         "SHDP11": {
             "preco": 1210.05
@@ -379,13 +379,13 @@
             "preco": 100.0
         },
         "CXAG11": {
-            "preco": 72.48
+            "preco": 71.74
         },
         "CXCI11": {
-            "preco": 63.08
+            "preco": 63.8
         },
         "CXCE11": {
-            "preco": 40.28
+            "preco": 39.79
         },
         "CXTL11": {
             "preco": 345.0
@@ -403,19 +403,19 @@
             "preco": 12.0
         },
         "GTWR11": {
-            "preco": 78.5
+            "preco": 76.25
         },
         "HBCR11": {
             "preco": 144.0
         },
         "HUCG11": {
-            "preco": 91.0
+            "preco": 90.0
         },
         "HUSC11": {
-            "preco": 99.98
+            "preco": 98.82
         },
         "HOSI11": {
-            "preco": 71.0
+            "preco": 71.3
         },
         "BLUE11": {
             "preco": 100.0
@@ -424,7 +424,7 @@
             "preco": 67.92
         },
         "MCCI11": {
-            "preco": 91.6
+            "preco": 91.19
         },
         "WTSP11": {
             "preco": 59.9
@@ -433,10 +433,10 @@
             "preco": 19.19
         },
         "RBRY11": {
-            "preco": 77.8
+            "preco": 77.1
         },
         "RBRP11": {
-            "preco": 49.59
+            "preco": 49.1
         },
         "FPNG11": {
             "preco": 339.99
@@ -451,7 +451,7 @@
             "preco": 10.25
         },
         "RZTR11": {
-            "preco": 70.16
+            "preco": 67.2
         },
         "ROOF11": {
             "preco": 247.97
@@ -460,46 +460,46 @@
             "preco": 137.98
         },
         "FISC11": {
-            "preco": 67.33
+            "preco": 67.0
         },
         "SAIC11": {
             "preco": 34.04
         },
         "SMRE11": {
-            "preco": 57.1
+            "preco": 55.77
         },
         "SOFF11": {
             "preco": 94.2
         },
         "TGAR11": {
-            "preco": 33.65
+            "preco": 32.55
         },
         "TRCO11": {
             "preco": 10.2
         },
         "TRUE11": {
-            "preco": 25.48
+            "preco": 24.01
         },
         "LVBI11": {
-            "preco": 104.69
+            "preco": 101.17
         },
         "PVBI11": {
-            "preco": 68.0
+            "preco": 64.78
         },
         "VERE11": {
             "preco": 445.76
         },
         "FIVN11": {
-            "preco": 2.32
+            "preco": 2.31
         },
         "VSHO11": {
-            "preco": 73.8
+            "preco": 72.21
         },
         "BMLT11": {
             "preco": 108.46
         },
         "BSLT11": {
-            "preco": 82.0
+            "preco": 81.0
         },
         "TCIN11": {
             "preco": 145.92
@@ -520,25 +520,25 @@
             "preco": 93.6
         },
         "GCRI11": {
-            "preco": 62.1
+            "preco": 61.8
         },
         "GCOI11": {
             "preco": 50.74
         },
         "GZIT11": {
-            "preco": 33.16
+            "preco": 32.56
         },
         "FIGS11": {
-            "preco": 48.2
+            "preco": 46.78
         },
         "GSFI11": {
-            "preco": 11.39
+            "preco": 11.3
         },
         "VXXV11": {
             "preco": 825.0
         },
         "ABCP11": {
-            "preco": 69.01
+            "preco": 70.5
         },
         "GRAV11": {
             "preco": 38.0
@@ -547,19 +547,19 @@
             "preco": 0.5
         },
         "GAME11": {
-            "preco": 8.46
+            "preco": 8.27
         },
         "GARE11": {
-            "preco": 8.23
+            "preco": 8.0
         },
         "HABT11": {
-            "preco": 62.95
+            "preco": 60.98
         },
         "AERO11": {
             "preco": 100.01
         },
         "HCTR11": {
-            "preco": 9.67
+            "preco": 9.72
         },
         "HCST11": {
             "preco": 38.56
@@ -571,10 +571,10 @@
             "preco": 60.59
         },
         "HGBL11": {
-            "preco": 8.7
+            "preco": 8.75
         },
         "HGBS11": {
-            "preco": 17.88
+            "preco": 17.57
         },
         "HDEL11": {
             "preco": 3.3
@@ -586,52 +586,52 @@
             "preco": 130.0
         },
         "HLOG11": {
-            "preco": 8.91
+            "preco": 8.83
         },
         "HOFC11": {
-            "preco": 32.37
+            "preco": 30.53
         },
         "HDOF11": {
             "preco": 75.0
         },
         "HRDF11": {
-            "preco": 2.85
+            "preco": 2.95
         },
         "HREC11": {
-            "preco": 8.38
+            "preco": 8.26
         },
         "SEED11": {
             "preco": 100.53
         },
         "HPDP11": {
-            "preco": 89.6
+            "preco": 89.8
         },
         "HFOF11": {
-            "preco": 5.95
+            "preco": 5.71
         },
         "VGRH11": {
-            "preco": 99.99
+            "preco": 100.0
         },
         "YEES11": {
             "preco": 90.0
         },
         "HGIC11": {
-            "preco": 39.23
+            "preco": 39.24
         },
         "HILG11": {
             "preco": 186.81
         },
         "HTMX11": {
-            "preco": 135.77
+            "preco": 132.32
         },
         "HSAF11": {
-            "preco": 74.34
+            "preco": 73.17
         },
         "HSLG11": {
-            "preco": 77.0
+            "preco": 76.21
         },
         "HSML11": {
-            "preco": 83.0
+            "preco": 80.17
         },
         "HUSI11": {
             "preco": 1199.99
@@ -649,37 +649,37 @@
             "preco": 80.0
         },
         "INHF11": {
-            "preco": 8.85
+            "preco": 8.7
         },
         "INLG11": {
-            "preco": 60.96
+            "preco": 59.53
         },
         "INRD11": {
             "preco": 72.65
         },
         "ITIT11": {
-            "preco": 57.25
+            "preco": 57.02
         },
         "IBBP11": {
-            "preco": 8.0
+            "preco": 7.78
         },
         "XPIN11": {
             "preco": 62.04
         },
         "IRIM11": {
-            "preco": 62.07
+            "preco": 59.72
         },
         "ICDI11": {
             "preco": 94.0
         },
         "ICRI11": {
-            "preco": 86.21
+            "preco": 82.34
         },
         "TMPS11": {
-            "preco": 66.29
+            "preco": 62.24
         },
         "ITRI11": {
-            "preco": 72.41
+            "preco": 69.86
         },
         "JASC11": {
             "preco": 105.0
@@ -688,61 +688,61 @@
             "preco": 135.0
         },
         "JFLL11": {
-            "preco": 43.02
+            "preco": 43.15
         },
         "JCCJ11": {
-            "preco": 142.83
+            "preco": 135.0
         },
         "JPRD11": {
             "preco": 100.0
         },
         "JSAF11": {
-            "preco": 6.8
+            "preco": 6.61
         },
         "JSRE11": {
-            "preco": 59.84
+            "preco": 59.49
         },
         "JSCR11": {
-            "preco": 7.81
+            "preco": 7.75
         },
         "KISU11": {
             "preco": 6.2
         },
         "KIVO11": {
-            "preco": 52.22
+            "preco": 51.09
         },
         "KCRE11": {
-            "preco": 8.24
+            "preco": 8.07
         },
         "KFEN11": {
             "preco": 1100.0
         },
         "KNHF11": {
-            "preco": 90.71
+            "preco": 87.35
         },
         "KNHY11": {
-            "preco": 94.15
+            "preco": 92.07
         },
         "KNRE11": {
-            "preco": 0.19
+            "preco": 0.15
         },
         "KNIP11": {
-            "preco": 89.62
+            "preco": 87.54
         },
         "KORE11": {
-            "preco": 65.28
+            "preco": 63.52
         },
         "KNRI11": {
-            "preco": 154.0
+            "preco": 149.72
         },
         "KNCR11": {
-            "preco": 104.61
+            "preco": 102.42
         },
         "KNSC11": {
-            "preco": 8.62
+            "preco": 8.37
         },
         "KNUQ11": {
-            "preco": 98.89
+            "preco": 96.8
         },
         "LMAI11": {
             "preco": 31.03
@@ -757,7 +757,7 @@
             "preco": 19.25
         },
         "LSOP11": {
-            "preco": 11.6
+            "preco": 11.0
         },
         "LRDI11": {
             "preco": 192.0
@@ -766,43 +766,43 @@
             "preco": 107.0
         },
         "LIFE11": {
-            "preco": 6.45
+            "preco": 6.27
         },
         "MAGM11": {
-            "preco": 9.99
+            "preco": 9.89
         },
         "MANA11": {
-            "preco": 8.8
+            "preco": 8.53
         },
         "MMVE11": {
             "preco": 70.0
         },
         "MCLO11": {
-            "preco": 10.26
+            "preco": 10.25
         },
         "MCRE11": {
-            "preco": 7.07
+            "preco": 6.85
         },
         "MXRF11": {
-            "preco": 8.96
+            "preco": 8.8
         },
         "MFII11": {
-            "preco": 28.83
+            "preco": 28.39
         },
         "MIDW11": {
             "preco": 11.0
         },
         "NCRI11": {
-            "preco": 6.52
+            "preco": 6.76
         },
         "APTO11": {
-            "preco": 5.4
+            "preco": 6.08
         },
         "EAGL11": {
             "preco": 100.0
         },
         "NEWL11": {
-            "preco": 106.49
+            "preco": 104.59
         },
         "NEWU11": {
             "preco": 113.97
@@ -811,13 +811,13 @@
             "preco": 2150.0
         },
         "OCRE11": {
-            "preco": 69.0
+            "preco": 74.88
         },
         "ONDA11": {
-            "preco": 7.38
+            "preco": 7.0
         },
         "ARRI11": {
-            "preco": 3.14
+            "preco": 2.98
         },
         "OBAL11": {
             "preco": 1095.0
@@ -826,7 +826,7 @@
             "preco": 2914.9
         },
         "OUJP11": {
-            "preco": 57.98
+            "preco": 56.82
         },
         "OXRL11": {
             "preco": 131.78
@@ -841,64 +841,64 @@
             "preco": 28.13
         },
         "PMIS11": {
-            "preco": 7.14
+            "preco": 6.98
         },
         "PQAG11": {
-            "preco": 53.79
+            "preco": 53.0
         },
         "PATA11": {
             "preco": 10.19
         },
         "PCIP11": {
-            "preco": 70.01
+            "preco": 68.84
         },
         "RCFF11": {
             "preco": 75.0
         },
         "PATC11": {
-            "preco": 33.68
+            "preco": 33.56
         },
         "HGRE11": {
-            "preco": 116.0
+            "preco": 111.43
         },
         "HGLG11": {
-            "preco": 147.1
+            "preco": 143.59
         },
         "PLAG11": {
-            "preco": 61.39
+            "preco": 60.43
         },
         "PATL11": {
             "preco": 64.15
         },
         "RBRL11": {
-            "preco": 71.99
+            "preco": 71.43
         },
         "PMLL11": {
-            "preco": 99.95
+            "preco": 97.32
         },
         "RBRX11": {
-            "preco": 6.88
+            "preco": 6.71
         },
         "HGCR11": {
-            "preco": 91.5
+            "preco": 88.68
         },
         "VCRR11": {
-            "preco": 52.99
+            "preco": 52.2
         },
         "HGRU11": {
-            "preco": 118.15
+            "preco": 115.46
         },
         "PSEC11": {
-            "preco": 48.4
+            "preco": 47.11
         },
         "TOPP11": {
-            "preco": 62.61
+            "preco": 60.18
         },
         "PEMA11": {
             "preco": 23.6
         },
         "PMRL11": {
-            "preco": 113.3
+            "preco": 113.81
         },
         "PRSN11": {
             "preco": 4.81
@@ -907,13 +907,13 @@
             "preco": 1.0
         },
         "PORD11": {
-            "preco": 7.98
+            "preco": 7.84
         },
         "PLRI11": {
             "preco": 5.5
         },
         "PRSV11": {
-            "preco": 25.0
+            "preco": 26.04
         },
         "TSER11": {
             "preco": 108.0
@@ -928,25 +928,25 @@
             "preco": 1300.0
         },
         "RZZR11": {
-            "preco": 128.32
+            "preco": 129.81
         },
         "FIIP11": {
-            "preco": 135.68
+            "preco": 133.01
         },
         "RBDS11": {
-            "preco": 1.5
+            "preco": 1.75
         },
         "RSPD11": {
             "preco": 714.16
         },
         "RBIR11": {
-            "preco": 62.3
+            "preco": 63.0
         },
         "RFOF11": {
             "preco": 64.49
         },
         "RBRD11": {
-            "preco": 38.08
+            "preco": 37.03
         },
         "RBLG11": {
             "preco": 16.0
@@ -964,7 +964,7 @@
             "preco": 68.0
         },
         "RINV11": {
-            "preco": 98.8
+            "preco": 97.98
         },
         "RCRI11": {
             "preco": 96.4
@@ -976,82 +976,82 @@
             "preco": 7.0
         },
         "RECM11": {
-            "preco": 5.92
+            "preco": 5.93
         },
         "RSRV11": {
-            "preco": 107.48
+            "preco": 106.97
         },
         "RBHG11": {
-            "preco": 52.36
+            "preco": 51.47
         },
         "RBHY11": {
-            "preco": 54.95
+            "preco": 51.53
         },
         "RBFY11": {
             "preco": 72.98
         },
         "RBFM11": {
-            "preco": 9.1
+            "preco": 8.98
         },
         "RBOP11": {
-            "preco": 187.78
+            "preco": 175.0
         },
         "RBIC11": {
-            "preco": 75.62
+            "preco": 73.45
         },
         "RCRB11": {
-            "preco": 134.05
+            "preco": 131.67
         },
         "RBRS11": {
             "preco": 47.99
         },
         "RBVA11": {
-            "preco": 8.21
+            "preco": 7.9
         },
         "RNGO11": {
-            "preco": 53.0
+            "preco": 53.41
         },
         "RZAK11": {
-            "preco": 69.27
+            "preco": 69.26
         },
         "RZAT11": {
-            "preco": 77.53
+            "preco": 77.45
         },
         "RZLC11": {
-            "preco": 1010.5
+            "preco": 1011.0
         },
         "RJDA11": {
             "preco": 130.0
         },
         "SAPI11": {
-            "preco": 8.14
+            "preco": 7.95
         },
         "SCPF11": {
-            "preco": 2.76
+            "preco": 2.75
         },
         "SEQR11": {
-            "preco": 54.02
+            "preco": 55.3
         },
         "SHPH11": {
-            "preco": 980.0
+            "preco": 930.03
         },
         "SHPP11": {
-            "preco": 10.9
+            "preco": 10.87
         },
         "WPLZ11": {
-            "preco": 48.0
+            "preco": 44.0
         },
         "REIT11": {
             "preco": 51.01
         },
         "SJAU11": {
-            "preco": 0.91
+            "preco": 0.89
         },
         "SOLR11": {
             "preco": 1051.35
         },
         "SPTW11": {
-            "preco": 23.2
+            "preco": 22.2
         },
         "LTMT11": {
             "preco": 93.78
@@ -1072,34 +1072,34 @@
             "preco": 12.12
         },
         "SPXS11": {
-            "preco": 7.25
+            "preco": 7.26
         },
         "STRX11": {
             "preco": 141.96
         },
         "SNEL11": {
-            "preco": 7.33
+            "preco": 7.17
         },
         "SNFF11": {
             "preco": 74.0
         },
         "SNME11": {
-            "preco": 9.4
+            "preco": 8.85
         },
         "SNCI11": {
-            "preco": 80.49
+            "preco": 79.95
         },
         "SPMO11": {
             "preco": 120.0
         },
         "TELM11": {
-            "preco": 9.5
+            "preco": 9.48
         },
         "TEPP11": {
-            "preco": 6.9
+            "preco": 6.75
         },
         "TRBL11": {
-            "preco": 45.7
+            "preco": 42.98
         },
         "NAUI11": {
             "preco": 984.0
@@ -1108,13 +1108,13 @@
             "preco": 1.15
         },
         "TVRI11": {
-            "preco": 83.46
+            "preco": 82.31
         },
         "VOTS11": {
-            "preco": 88.61
+            "preco": 86.83
         },
         "TJKB11": {
-            "preco": 254.56
+            "preco": 248.5
         },
         "TORD11": {
             "preco": 0.9
@@ -1123,55 +1123,55 @@
             "preco": 58.9
         },
         "TRXY11": {
-            "preco": 6.61
+            "preco": 6.51
         },
         "TRXF11": {
-            "preco": 57.0
+            "preco": 54.34
         },
         "TRXB11": {
             "preco": 198.0
         },
         "MGHT11": {
-            "preco": 11.91
+            "preco": 11.81
         },
         "URHF11": {
-            "preco": 57.3
+            "preco": 55.0
         },
         "URPR11": {
-            "preco": 16.39
+            "preco": 16.2
         },
         "VVCO11": {
             "preco": 10.0
         },
         "VVMR11": {
-            "preco": 78.14
+            "preco": 78.1
         },
         "VPPR11": {
-            "preco": 25.0
+            "preco": 24.45
         },
         "VVDI11": {
             "preco": 10.0
         },
         "VVCR11": {
-            "preco": 8.39
+            "preco": 8.4
         },
         "VVRI11": {
-            "preco": 8.3
+            "preco": 7.95
         },
         "VGIR11": {
-            "preco": 8.71
+            "preco": 8.48
         },
         "VGIP11": {
-            "preco": 65.47
+            "preco": 64.07
         },
         "VGII11": {
             "preco": 64.06
         },
         "VGHF11": {
-            "preco": 4.37
+            "preco": 4.21
         },
         "VGRI11": {
-            "preco": 5.32
+            "preco": 5.19
         },
         "BLMO11": {
             "preco": 95.0
@@ -1183,31 +1183,31 @@
             "preco": 101.0
         },
         "VSLH11": {
-            "preco": 1.3
+            "preco": 1.33
         },
         "FVPQ11": {
             "preco": 41.5
         },
         "VCRI11": {
-            "preco": 6.68
+            "preco": 6.6
         },
         "VTOT11": {
-            "preco": 56.66
+            "preco": 58.85
         },
         "VIUR11": {
-            "preco": 2.38
+            "preco": 2.37
         },
         "VILG11": {
-            "preco": 91.99
+            "preco": 88.72
         },
         "VIML11": {
-            "preco": 49.0
+            "preco": 51.99
         },
         "VINO11": {
-            "preco": 4.13
+            "preco": 3.99
         },
         "VISC11": {
-            "preco": 105.66
+            "preco": 101.37
         },
         "STYI11": {
             "preco": 1100.0
@@ -1216,7 +1216,7 @@
             "preco": 1266.67
         },
         "WHGR11": {
-            "preco": 8.21
+            "preco": 7.87
         },
         "WTXA11": {
             "preco": 1.0
@@ -1225,34 +1225,34 @@
             "preco": 78.0
         },
         "XPCM11": {
-            "preco": 7.07
+            "preco": 6.99
         },
         "XPCI11": {
-            "preco": 76.4
+            "preco": 75.02
         },
         "XPLG11": {
-            "preco": 92.0
+            "preco": 89.57
         },
         "XPML11": {
-            "preco": 90.16
+            "preco": 89.26
         },
         "XPSF11": {
-            "preco": 6.1
+            "preco": 5.91
         },
         "YUFI11": {
             "preco": 15.0
         },
         "ZAGH11": {
-            "preco": 6.0
+            "preco": 5.98
         },
         "GGRC11": {
-            "preco": 8.58
+            "preco": 8.47
         },
         "ZAVC11": {
-            "preco": 9.23
+            "preco": 9.02
         },
         "ZAVI11": {
-            "preco": 9.0
+            "preco": 8.93
         },
         "ZIFI11": {
             "preco": 749.99

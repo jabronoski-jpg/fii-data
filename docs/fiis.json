@@ -1,6 +1,6 @@
 {
     "versao": 1,
-    "gerado_em": "2026-12-03T16:51:50Z",
+    "gerado_em": "2026-12-04T09:03:40Z",
     "origem": "B3",
     "quantidade": 531,
     "dados": [
@@ -2021,18 +2021,6 @@
             "razao_social": "MULTIOFFICES I - FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA"
         },
         {
-            "codigo": "NCRI",
-            "ticker": "NCRI11",
-            "nome": "FII VINCI CI",
-            "razao_social": "NAVI CRÉDITO IMOBILIÁRIO FUNDO DE INVESTIMENTO IMOBILIÁRIO - RESPONSABILIDADE LIMITADA"
-        },
-        {
-            "codigo": "APTO",
-            "ticker": "APTO11",
-            "nome": "FII VINCI AP",
-            "razao_social": "NAVI RESIDENCIAL FUNDO DE INVESTIMENTO IMOBILIÁRIO - RESPONSABILIDADE  LIMITADA"
-        },
-        {
             "codigo": "EAGL",
             "ticker": "EAGL11",
             "nome": "FII EAGL",
@@ -3047,6 +3035,12 @@
             "razao_social": "VINCI CREDIT SECURITIES FUNDO DE INVESTIMENTO IMOBILIÁRIO - RESPONSABILIDADE LIMITADA"
         },
         {
+            "codigo": "NCRI",
+            "ticker": "NCRI11",
+            "nome": "FII VINCI CI",
+            "razao_social": "VINCI CRÉDITO IMOBILIÁRIO FUNDO DE INVESTIMENTO IMOBILIÁRIO - RESPONSABILIDADE LIMITADA"
+        },
+        {
             "codigo": "VTOT",
             "ticker": "VTOT11",
             "nome": "FII VINCI TR",
@@ -3087,6 +3081,12 @@
             "ticker": "VIOL11",
             "nome": "FII VIOL",
             "razao_social": "VINCI OPORTUNIDADES LOGÍSTICAS FII RESPONSABILIDADE LIMITADA"
+        },
+        {
+            "codigo": "APTO",
+            "ticker": "APTO11",
+            "nome": "FII VINCI AP",
+            "razao_social": "VINCI RESIDENCIAL FUNDO DE INVESTIMENTO IMOBILIÁRIO - RESPONSABILIDADE LIMITADA"
         },
         {
             "codigo": "VISC",

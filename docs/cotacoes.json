@@ -1,12 +1,12 @@
 {
     "versao": 1,
-    "gerado_em": "2026-12-06T03:56:35Z",
+    "gerado_em": "2026-12-06T12:49:10Z",
     "origem": "Yahoo Finance",
-    "data_pregao": "2026-12-03",
+    "data_pregao": "2026-12-06",
     "estatisticas": {
         "consultados": 532,
-        "com_cotacao": 416,
-        "sem_cotacao": 116
+        "com_cotacao": 421,
+        "sem_cotacao": 111
     },
     "dados": {
         "ADSH11": {
@@ -16,7 +16,7 @@
             "preco": 93.54
         },
         "AFHF11": {
-            "preco": 9.98
+            "preco": 9.99
         },
         "AJFI11": {
             "preco": 8.27
@@ -52,7 +52,7 @@
             "preco": 5.6
         },
         "ARXD11": {
-            "preco": 6.54
+            "preco": 6.53
         },
         "AZPL11": {
             "preco": 7.58
@@ -67,19 +67,19 @@
             "preco": 111.28
         },
         "BBFO11": {
-            "preco": 57.8
+            "preco": 57.6
         },
         "BBIG11": {
             "preco": 5.22
         },
         "BBRC11": {
-            "preco": 99.18
+            "preco": 98.3
         },
         "BFCC11": {
             "preco": 105.48
         },
         "BGRB11": {
-            "preco": 130.0
+            "preco": 120.0
         },
         "BLOG11": {
             "preco": 7.8
@@ -88,7 +88,7 @@
             "preco": 26.61
         },
         "BMLC11": {
-            "preco": 97.16
+            "preco": 100.02
         },
         "BCIA11": {
             "preco": 80.1
@@ -157,7 +157,7 @@
             "preco": 72.5
         },
         "CRFF11": {
-            "preco": 64.5
+            "preco": 64.69
         },
         "CXRI11": {
             "preco": 63.69
@@ -190,7 +190,7 @@
             "preco": 26.5
         },
         "BLCA11": {
-            "preco": 85.69
+            "preco": 85.47
         },
         "CNES11": {
             "preco": 1.47
@@ -199,13 +199,13 @@
             "preco": 4.07
         },
         "CENU11": {
-            "preco": 100.0
+            "preco": 90.0
         },
         "CFII11": {
             "preco": 365.0
         },
         "CJCT11": {
-            "preco": 80.14
+            "preco": 87.49
         },
         "CIXF11": {
             "preco": 114.52
@@ -217,7 +217,7 @@
             "preco": 83.18
         },
         "RENV11": {
-            "preco": 5.77
+            "preco": 5.78
         },
         "IBCR11": {
             "preco": 32.39
@@ -238,7 +238,7 @@
             "preco": 12290.0
         },
         "DPRO11": {
-            "preco": 4.96
+            "preco": 4.93
         },
         "DEVA11": {
             "preco": 14.12
@@ -253,7 +253,7 @@
             "preco": 1.2
         },
         "EDGE11": {
-            "preco": 805.0
+            "preco": 700.06
         },
         "EMET11": {
             "preco": 9.11
@@ -262,7 +262,7 @@
             "preco": 2.98
         },
         "EQIR11": {
-            "preco": 7.95
+            "preco": 7.94
         },
         "ERCR11": {
             "preco": 5008.34
@@ -274,7 +274,7 @@
             "preco": 525.0
         },
         "EXES11": {
-            "preco": 9.53
+            "preco": 9.55
         },
         "FLCR11": {
             "preco": 89.41
@@ -304,7 +304,7 @@
             "preco": 145.45
         },
         "FIIB11": {
-            "preco": 416.9
+            "preco": 417.4
         },
         "FMOF11": {
             "preco": 19.0
@@ -334,7 +334,7 @@
             "preco": 700.0
         },
         "EDGA11": {
-            "preco": 12.72
+            "preco": 12.8
         },
         "FYTO11": {
             "preco": 7.23
@@ -346,7 +346,7 @@
             "preco": 182.0
         },
         "MAXR11": {
-            "preco": 55.92
+            "preco": 55.93
         },
         "PQDP11": {
             "preco": 2333.23
@@ -379,7 +379,7 @@
             "preco": 100.0
         },
         "CXAG11": {
-            "preco": 71.19
+            "preco": 71.0
         },
         "CXCI11": {
             "preco": 62.27
@@ -403,19 +403,19 @@
             "preco": 12.07
         },
         "GTWR11": {
-            "preco": 76.09
+            "preco": 75.82
         },
         "HBCR11": {
             "preco": 144.0
         },
         "HUCG11": {
-            "preco": 77.97
+            "preco": 77.0
         },
         "HUSC11": {
             "preco": 99.0
         },
         "HOSI11": {
-            "preco": 71.99
+            "preco": 71.0
         },
         "BLUE11": {
             "preco": 100.0
@@ -424,7 +424,7 @@
             "preco": 67.92
         },
         "MCCI11": {
-            "preco": 90.71
+            "preco": 90.45
         },
         "WTSP11": {
             "preco": 60.0
@@ -460,7 +460,7 @@
             "preco": 138.23
         },
         "FISC11": {
-            "preco": 67.33
+            "preco": 68.5
         },
         "SAIC11": {
             "preco": 34.04
@@ -481,7 +481,7 @@
             "preco": 24.8
         },
         "LVBI11": {
-            "preco": 102.37
+            "preco": 102.44
         },
         "PVBI11": {
             "preco": 61.02
@@ -496,7 +496,7 @@
             "preco": 73.58
         },
         "BMLT11": {
-            "preco": 108.46
+            "preco": 108.0
         },
         "BSLT11": {
             "preco": 70.0
@@ -508,7 +508,7 @@
             "preco": 129.13
         },
         "GSRF11": {
-            "preco": 122.12
+            "preco": 122.2
         },
         "GFDL11": {
             "preco": 123.46
@@ -529,7 +529,7 @@
             "preco": 32.73
         },
         "FIGS11": {
-            "preco": 46.71
+            "preco": 47.25
         },
         "GSFI11": {
             "preco": 11.0
@@ -541,7 +541,7 @@
             "preco": 66.0
         },
         "GRAV11": {
-            "preco": 38.5
+            "preco": 38.0
         },
         "RCFA11": {
             "preco": 0.51
@@ -565,7 +565,7 @@
             "preco": 38.56
         },
         "HAAA11": {
-            "preco": 54.99
+            "preco": 53.0
         },
         "ATSA11": {
             "preco": 60.39
@@ -606,6 +606,9 @@
         "HPDP11": {
             "preco": 89.35
         },
+        "STRY11": {
+            "preco": 95.9
+        },
         "HFOF11": {
             "preco": 5.68
         },
@@ -618,11 +621,14 @@
         "HGIC11": {
             "preco": 39.11
         },
+        "HIRE11": {
+            "preco": 100.36
+        },
         "HILG11": {
             "preco": 186.81
         },
         "HTMX11": {
-            "preco": 130.5
+            "preco": 130.46
         },
         "HSAF11": {
             "preco": 72.34
@@ -643,7 +649,7 @@
             "preco": 497.35
         },
         "IMMB11": {
-            "preco": 155.0
+            "preco": 167.0
         },
         "INDE11": {
             "preco": 60.0
@@ -661,7 +667,10 @@
             "preco": 56.92
         },
         "IBBP11": {
-            "preco": 7.54
+            "preco": 7.55
+        },
+        "IVBP11": {
+            "preco": 9.42
         },
         "XPIN11": {
             "preco": 62.04
@@ -673,7 +682,7 @@
             "preco": 92.99
         },
         "ICRI11": {
-            "preco": 81.57
+            "preco": 81.72
         },
         "TMPS11": {
             "preco": 62.57
@@ -682,7 +691,7 @@
             "preco": 67.77
         },
         "JASC11": {
-            "preco": 105.0
+            "preco": 104.97
         },
         "VJFD11": {
             "preco": 135.0
@@ -697,7 +706,7 @@
             "preco": 100.0
         },
         "JSAF11": {
-            "preco": 6.46
+            "preco": 6.5
         },
         "JSRE11": {
             "preco": 58.25
@@ -757,10 +766,10 @@
             "preco": 18.86
         },
         "LSOP11": {
-            "preco": 11.0
+            "preco": 11.6
         },
         "LRDI11": {
-            "preco": 186.0
+            "preco": 189.0
         },
         "LASC11": {
             "preco": 106.99
@@ -778,7 +787,7 @@
             "preco": 70.0
         },
         "MCLO11": {
-            "preco": 9.46
+            "preco": 10.18
         },
         "MCRE11": {
             "preco": 6.56
@@ -808,7 +817,7 @@
             "preco": 67.0
         },
         "ONDA11": {
-            "preco": 6.9
+            "preco": 6.89
         },
         "ARRI11": {
             "preco": 2.98
@@ -838,7 +847,7 @@
             "preco": 6.92
         },
         "PQAG11": {
-            "preco": 53.0
+            "preco": 53.99
         },
         "PATA11": {
             "preco": 10.24
@@ -873,6 +882,9 @@
         "RBRX11": {
             "preco": 6.5
         },
+        "RBRK11": {
+            "preco": 105.51
+        },
         "HGCR11": {
             "preco": 88.0
         },
@@ -883,7 +895,7 @@
             "preco": 113.5
         },
         "PSEC11": {
-            "preco": 45.87
+            "preco": 45.98
         },
         "TOPP11": {
             "preco": 61.0
@@ -892,7 +904,7 @@
             "preco": 23.65
         },
         "PMRL11": {
-            "preco": 113.44
+            "preco": 113.49
         },
         "PRSN11": {
             "preco": 4.81
@@ -904,7 +916,7 @@
             "preco": 7.63
         },
         "PLRI11": {
-            "preco": 5.5
+            "preco": 5.1
         },
         "PRSV11": {
             "preco": 25.12
@@ -914,6 +926,9 @@
         },
         "FPAB11": {
             "preco": 218.0
+        },
+        "QTZD11": {
+            "preco": 10.42
         },
         "RZZV11": {
             "preco": 1050.0
@@ -934,13 +949,13 @@
             "preco": 673.7
         },
         "RBIR11": {
-            "preco": 62.1
+            "preco": 62.11
         },
         "RFOF11": {
             "preco": 64.49
         },
         "RBRD11": {
-            "preco": 36.99
+            "preco": 37.08
         },
         "RBLG11": {
             "preco": 16.0
@@ -967,7 +982,7 @@
             "preco": 6.15
         },
         "RMBS11": {
-            "preco": 6.9
+            "preco": 6.99
         },
         "RECM11": {
             "preco": 5.84
@@ -991,7 +1006,7 @@
             "preco": 170.04
         },
         "RBIC11": {
-            "preco": 73.05
+            "preco": 73.03
         },
         "RCRB11": {
             "preco": 129.6
@@ -1003,13 +1018,13 @@
             "preco": 7.58
         },
         "RNGO11": {
-            "preco": 54.21
+            "preco": 54.2
         },
         "RZAK11": {
             "preco": 67.99
         },
         "RZAT11": {
-            "preco": 77.79
+            "preco": 77.8
         },
         "RZLC11": {
             "preco": 1012.16
@@ -1018,13 +1033,13 @@
             "preco": 130.0
         },
         "SAPI11": {
-            "preco": 7.78
+            "preco": 7.67
         },
         "SCPF11": {
             "preco": 2.65
         },
         "SEQR11": {
-            "preco": 55.57
+            "preco": 55.6
         },
         "SHPH11": {
             "preco": 922.99
@@ -1057,7 +1072,7 @@
             "preco": 104.28
         },
         "PMFO11": {
-            "preco": 75.72
+            "preco": 78.42
         },
         "SPGM11": {
             "preco": 13.36
@@ -1123,13 +1138,13 @@
             "preco": 52.6
         },
         "TRXB11": {
-            "preco": 190.62
+            "preco": 196.14
         },
         "MGHT11": {
             "preco": 11.99
         },
         "URHF11": {
-            "preco": 60.63
+            "preco": 60.56
         },
         "URPR11": {
             "preco": 15.92
@@ -1448,19 +1463,7 @@
             "motivo": "Sem dados no Yahoo Finance"
         },
         {
-            "ticker": "STRY11",
-            "motivo": "Sem dados no Yahoo Finance"
-        },
-        {
-            "ticker": "HIRE11",
-            "motivo": "Sem dados no Yahoo Finance"
-        },
-        {
             "ticker": "IVCI11",
-            "motivo": "Sem dados no Yahoo Finance"
-        },
-        {
-            "ticker": "IVBP11",
             "motivo": "Sem dados no Yahoo Finance"
         },
         {
@@ -1584,19 +1587,11 @@
             "motivo": "Sem dados no Yahoo Finance"
         },
         {
-            "ticker": "RBRK11",
-            "motivo": "Sem dados no Yahoo Finance"
-        },
-        {
             "ticker": "PCAS11",
             "motivo": "Sem dados no Yahoo Finance"
         },
         {
             "ticker": "PBLV11",
-            "motivo": "Sem dados no Yahoo Finance"
-        },
-        {
-            "ticker": "QTZD11",
             "motivo": "Sem dados no Yahoo Finance"
         },
         {

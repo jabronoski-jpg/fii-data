@@ -1,8 +1,8 @@
 {
     "versao": 1,
-    "gerado_em": "2026-12-10T10:48:43Z",
+    "gerado_em": "2026-12-11T04:00:43Z",
     "origem": "Yahoo Finance",
-    "data_pregao": "2026-12-09",
+    "data_pregao": "2026-12-10",
     "estatisticas": {
         "consultados": 530,
         "com_cotacao": 416,
@@ -49,7 +49,7 @@
             "preco": 1.0
         },
         "ARTE11": {
-            "preco": 5.52
+            "preco": 5.56
         },
         "ARXD11": {
             "preco": 6.83
@@ -451,7 +451,7 @@
             "preco": 21.85
         },
         "RRES11": {
-            "preco": 8.5
+            "preco": 10.0
         },
         "RZTR11": {
             "preco": 67.0
@@ -460,7 +460,7 @@
             "preco": 247.97
         },
         "HOMS11": {
-            "preco": 138.41
+            "preco": 138.47
         },
         "FISC11": {
             "preco": 67.33
@@ -481,7 +481,7 @@
             "preco": 10.2
         },
         "TRUE11": {
-            "preco": 24.3
+            "preco": 22.37
         },
         "LVBI11": {
             "preco": 98.43
@@ -616,7 +616,7 @@
             "preco": 5.39
         },
         "VGRH11": {
-            "preco": 98.0
+            "preco": 96.04
         },
         "YEES11": {
             "preco": 90.0
@@ -676,7 +676,7 @@
             "preco": 57.48
         },
         "ICDI11": {
-            "preco": 94.0
+            "preco": 105.0
         },
         "ICRI11": {
             "preco": 80.56
@@ -700,7 +700,7 @@
             "preco": 134.9
         },
         "JPRD11": {
-            "preco": 99.99
+            "preco": 100.0
         },
         "JSAF11": {
             "preco": 6.37
@@ -973,7 +973,7 @@
             "preco": 6.75
         },
         "RECM11": {
-            "preco": 5.82
+            "preco": 5.92
         },
         "RSRV11": {
             "preco": 107.82
@@ -1189,7 +1189,7 @@
             "preco": 6.44
         },
         "VTOT11": {
-            "preco": 60.2
+            "preco": 57.19
         },
         "VIUR11": {
             "preco": 2.38

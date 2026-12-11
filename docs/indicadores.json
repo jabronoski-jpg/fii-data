@@ -1,6 +1,6 @@
 {
     "versao": 1,
-    "gerado_em": "2026-12-11T04:02:10Z",
+    "gerado_em": "2026-12-11T20:38:43Z",
     "origem": "Calculado",
     "quantidade": 416,
     "dados": {
@@ -13,12 +13,12 @@
             "dy_12m": 2.39
         },
         "AFHI11": {
-            "preco": 92.25,
+            "preco": 92.5,
             "tipo": "papel",
             "segmento": "cri",
             "ultimo_dividendo": 0.97,
             "dividendos_12m": 11.996289,
-            "dy_12m": 13.0
+            "dy_12m": 12.97
         },
         "AFHF11": {
             "preco": 9.96,
@@ -29,28 +29,28 @@
             "dy_12m": 15.91
         },
         "AJFI11": {
-            "preco": 8.21,
+            "preco": 8.16,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.062,
             "dividendos_12m": 0.655,
-            "dy_12m": 7.98
+            "dy_12m": 8.03
         },
         "ALZC11": {
-            "preco": 6.39,
+            "preco": 6.31,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.09,
             "dividendos_12m": 1.187,
-            "dy_12m": 18.58
+            "dy_12m": 18.81
         },
         "ALZR11": {
-            "preco": 9.74,
+            "preco": 9.56,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.085,
             "dividendos_12m": 1.006658,
-            "dy_12m": 10.34
+            "dy_12m": 10.53
         },
         "AURB11": {
             "preco": 87.68,
@@ -69,12 +69,12 @@
             "dy_12m": 0
         },
         "AIEC11": {
-            "preco": 71.16,
+            "preco": 69.4,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.38,
             "dividendos_12m": 4.28,
-            "dy_12m": 6.01
+            "dy_12m": 6.17
         },
         "AVUR11": {
             "preco": 88.19,
@@ -85,12 +85,12 @@
             "dy_12m": 25.29
         },
         "AROA11": {
-            "preco": 1.35,
+            "preco": 1.21,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.0076,
             "dividendos_12m": 0.0902,
-            "dy_12m": 6.68
+            "dy_12m": 7.45
         },
         "EIRA11": {
             "preco": 104.3,
@@ -109,44 +109,44 @@
             "dy_12m": 0.85
         },
         "ARTE11": {
-            "preco": 5.56,
+            "preco": 5.64,
             "tipo": null,
             "segmento": null,
-            "ultimo_dividendo": 0.12,
-            "dividendos_12m": 0.9,
-            "dy_12m": 16.19
+            "ultimo_dividendo": 0.1,
+            "dividendos_12m": 1.0,
+            "dy_12m": 17.73
         },
         "ARXD11": {
-            "preco": 6.83,
+            "preco": 7.08,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.09,
             "dividendos_12m": 1.1,
-            "dy_12m": 16.11
+            "dy_12m": 15.54
         },
         "AZPL11": {
-            "preco": 7.58,
+            "preco": 7.54,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.075,
             "dividendos_12m": 0.915,
-            "dy_12m": 12.07
+            "dy_12m": 12.14
         },
         "BCRI11": {
-            "preco": 50.29,
+            "preco": 48.1,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.63,
             "dividendos_12m": 8.95,
-            "dy_12m": 17.8
+            "dy_12m": 18.61
         },
         "BNFS11": {
-            "preco": 31.5,
+            "preco": 31.99,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.4,
             "dividendos_12m": 6.3,
-            "dy_12m": 20.0
+            "dy_12m": 19.69
         },
         "BTML11": {
             "preco": 111.28,
@@ -157,28 +157,28 @@
             "dy_12m": 5.42
         },
         "BBFO11": {
-            "preco": 57.32,
+            "preco": 56.74,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.67,
             "dividendos_12m": 10.54,
-            "dy_12m": 18.39
+            "dy_12m": 18.58
         },
         "BBIG11": {
-            "preco": 5.1,
+            "preco": 5.05,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.04,
             "dividendos_12m": 0.64,
-            "dy_12m": 12.55
+            "dy_12m": 12.67
         },
         "BBRC11": {
-            "preco": 98.03,
+            "preco": 97.06,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 1.05,
             "dividendos_12m": 14.75,
-            "dy_12m": 15.05
+            "dy_12m": 15.2
         },
         "BINR11": {
             "preco": 919.99,
@@ -213,28 +213,28 @@
             "dy_12m": 6.19
         },
         "BLMG11": {
-            "preco": 25.24,
+            "preco": 25.01,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.39,
             "dividendos_12m": 4.7359,
-            "dy_12m": 18.76
+            "dy_12m": 18.94
         },
         "BMLC11": {
-            "preco": 100.03,
+            "preco": 99.22,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.8,
             "dividendos_12m": 9.05,
-            "dy_12m": 9.05
+            "dy_12m": 9.12
         },
         "BCIA11": {
-            "preco": 79.74,
+            "preco": 79.05,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.86,
             "dividendos_12m": 10.43,
-            "dy_12m": 13.08
+            "dy_12m": 13.19
         },
         "BVAR11": {
             "preco": 1144.33,
@@ -253,36 +253,36 @@
             "dy_12m": 0
         },
         "FATN11": {
-            "preco": 75.92,
+            "preco": 75.66,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.8,
             "dividendos_12m": 9.6,
-            "dy_12m": 12.64
+            "dy_12m": 12.69
         },
         "BRCO11": {
-            "preco": 104.61,
+            "preco": 103.96,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.91,
             "dividendos_12m": 11.08,
-            "dy_12m": 10.59
+            "dy_12m": 10.66
         },
         "BICE11": {
-            "preco": 375.0,
+            "preco": 350.0,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.4,
             "dividendos_12m": 363.08,
-            "dy_12m": 96.82
+            "dy_12m": 103.74
         },
         "BIME11": {
-            "preco": 4.27,
+            "preco": 4.24,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.06,
             "dividendos_12m": 0.77,
-            "dy_12m": 18.03
+            "dy_12m": 18.16
         },
         "BRIP11": {
             "preco": 600.0,
@@ -309,12 +309,12 @@
             "dy_12m": 3.39
         },
         "BROF11": {
-            "preco": 56.11,
+            "preco": 56.18,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.57,
             "dividendos_12m": 6.74,
-            "dy_12m": 12.01
+            "dy_12m": 12.0
         },
         "LLAO11": {
             "preco": 57.2,
@@ -325,60 +325,60 @@
             "dy_12m": 76.37
         },
         "BTHI11": {
-            "preco": 43.99,
+            "preco": 43.51,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.45,
             "dividendos_12m": 4.975,
-            "dy_12m": 11.31
+            "dy_12m": 11.43
         },
         "BRCR11": {
-            "preco": 39.04,
+            "preco": 39.1,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.41,
             "dividendos_12m": 4.92,
-            "dy_12m": 12.6
+            "dy_12m": 12.58
         },
         "BTCI11": {
-            "preco": 7.81,
+            "preco": 7.67,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.09,
             "dividendos_12m": 1.155,
-            "dy_12m": 14.79
+            "dy_12m": 15.06
         },
         "BTLG11": {
-            "preco": 96.21,
+            "preco": 95.62,
             "tipo": "tijolo",
             "segmento": "logistica",
             "ultimo_dividendo": 0.81,
             "dividendos_12m": 9.650665,
-            "dy_12m": 10.03
+            "dy_12m": 10.09
         },
         "BTHF11": {
-            "preco": 7.75,
+            "preco": 7.87,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.101,
             "dividendos_12m": 1.21699,
-            "dy_12m": 15.7
+            "dy_12m": 15.46
         },
         "BTRU11": {
-            "preco": 88.5,
+            "preco": 88.0,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.85,
             "dividendos_12m": 10.55,
-            "dy_12m": 11.92
+            "dy_12m": 11.99
         },
         "BPML11": {
-            "preco": 87.23,
+            "preco": 83.47,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.92,
             "dividendos_12m": 11.04,
-            "dy_12m": 12.66
+            "dy_12m": 13.23
         },
         "BTWR11": {
             "preco": 92.49,
@@ -397,36 +397,36 @@
             "dy_12m": 9.07
         },
         "CXCO11": {
-            "preco": 72.86,
+            "preco": 72.47,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.75,
             "dividendos_12m": 9.16,
-            "dy_12m": 12.57
+            "dy_12m": 12.64
         },
         "CRFF11": {
-            "preco": 63.67,
+            "preco": 63.61,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.65,
             "dividendos_12m": 7.76,
-            "dy_12m": 12.19
+            "dy_12m": 12.2
         },
         "CXRI11": {
-            "preco": 64.09,
+            "preco": 63.91,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.65,
             "dividendos_12m": 7.62,
-            "dy_12m": 11.89
+            "dy_12m": 11.92
         },
         "CCME11": {
-            "preco": 8.58,
+            "preco": 8.61,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.086,
-            "dividendos_12m": 1.036,
-            "dy_12m": 12.07
+            "dividendos_12m": 1.038,
+            "dy_12m": 12.06
         },
         "KONG11": {
             "preco": 101.0,
@@ -437,20 +437,20 @@
             "dy_12m": 0
         },
         "CPUR11": {
-            "preco": 10.32,
+            "preco": 10.15,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.065,
             "dividendos_12m": 1.108522,
-            "dy_12m": 10.74
+            "dy_12m": 10.92
         },
         "CPLG11": {
-            "preco": 10.89,
+            "preco": 10.88,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.13,
-            "dividendos_12m": 0.765612,
-            "dy_12m": 7.03
+            "dividendos_12m": 0.794445,
+            "dy_12m": 7.3
         },
         "CPOF11": {
             "preco": 119.99,
@@ -461,52 +461,52 @@
             "dy_12m": 8.69
         },
         "CPTS11": {
-            "preco": 6.8,
+            "preco": 6.69,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.09,
             "dividendos_12m": 1.08,
-            "dy_12m": 15.88
+            "dy_12m": 16.14
         },
         "CPSH11": {
-            "preco": 9.19,
+            "preco": 9.11,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.11,
             "dividendos_12m": 1.36,
-            "dy_12m": 14.8
+            "dy_12m": 14.93
         },
         "CACR11": {
-            "preco": 8.22,
+            "preco": 8.78,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.04,
             "dividendos_12m": 13.19,
-            "dy_12m": 160.46
+            "dy_12m": 150.23
         },
         "CBOP11": {
-            "preco": 26.3,
+            "preco": 27.9,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.2,
             "dividendos_12m": 2.46,
-            "dy_12m": 9.35
+            "dy_12m": 8.82
         },
         "BLCA11": {
-            "preco": 85.0,
+            "preco": 86.96,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.55,
-            "dividendos_12m": 10.3,
-            "dy_12m": 12.12
+            "dividendos_12m": 10.35,
+            "dy_12m": 11.9
         },
         "CNES11": {
-            "preco": 1.61,
+            "preco": 1.6,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.007439,
             "dividendos_12m": 0.102303,
-            "dy_12m": 6.35
+            "dy_12m": 6.39
         },
         "CTXT11": {
             "preco": 3.75,
@@ -533,12 +533,12 @@
             "dy_12m": 241.44
         },
         "CJCT11": {
-            "preco": 89.98,
+            "preco": 86.94,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.24,
             "dividendos_12m": 3.278475,
-            "dy_12m": 3.64
+            "dy_12m": 3.77
         },
         "CIXF11": {
             "preco": 114.52,
@@ -557,23 +557,23 @@
             "dy_12m": 13.34
         },
         "CLIN11": {
-            "preco": 81.21,
+            "preco": 80.57,
             "tipo": null,
             "segmento": null,
-            "ultimo_dividendo": 0.9,
-            "dividendos_12m": 11.96,
-            "dy_12m": 14.73
+            "ultimo_dividendo": 1.0,
+            "dividendos_12m": 12.0,
+            "dy_12m": 14.89
         },
         "RENV11": {
-            "preco": 5.44,
+            "preco": 5.63,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.08,
             "dividendos_12m": 0.96,
-            "dy_12m": 17.65
+            "dy_12m": 17.05
         },
         "IBCR11": {
-            "preco": 34.01,
+            "preco": 34.0,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.35,
@@ -581,12 +581,12 @@
             "dy_12m": 20.88
         },
         "CYCR11": {
-            "preco": 7.92,
+            "preco": 7.72,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.106,
             "dividendos_12m": 1.272,
-            "dy_12m": 16.06
+            "dy_12m": 16.48
         },
         "CYLD11": {
             "preco": 120.0,
@@ -597,12 +597,12 @@
             "dy_12m": 65.99
         },
         "DAMA11": {
-            "preco": 4.12,
+            "preco": 4.1,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.056251,
             "dividendos_12m": 0.89884,
-            "dy_12m": 21.82
+            "dy_12m": 21.92
         },
         "DAYM11": {
             "preco": 3.96,
@@ -621,20 +621,20 @@
             "dy_12m": 0
         },
         "DPRO11": {
-            "preco": 5.04,
+            "preco": 4.95,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.06,
             "dividendos_12m": 0.72,
-            "dy_12m": 14.29
+            "dy_12m": 14.55
         },
         "DEVA11": {
-            "preco": 12.92,
+            "preco": 13.05,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.26,
             "dividendos_12m": 3.62,
-            "dy_12m": 28.02
+            "dy_12m": 27.74
         },
         "DAMT11": {
             "preco": 11.01,
@@ -661,7 +661,7 @@
             "dy_12m": 0
         },
         "EDGE11": {
-            "preco": 700.02,
+            "preco": 700.03,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 36.6,
@@ -669,12 +669,12 @@
             "dy_12m": 27.59
         },
         "EMET11": {
-            "preco": 9.01,
+            "preco": 9.08,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.0789,
             "dividendos_12m": 1.2489,
-            "dy_12m": 13.86
+            "dy_12m": 13.75
         },
         "EGYR11": {
             "preco": 2.98,
@@ -685,12 +685,12 @@
             "dy_12m": 0
         },
         "EQIR11": {
-            "preco": 7.77,
+            "preco": 7.68,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.1,
             "dividendos_12m": 1.200695,
-            "dy_12m": 15.45
+            "dy_12m": 15.63
         },
         "ERCR11": {
             "preco": 5008.34,
@@ -701,12 +701,12 @@
             "dy_12m": 32.9
         },
         "ERPA11": {
-            "preco": 127.45,
+            "preco": 126.99,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.94,
             "dividendos_12m": 11.23,
-            "dy_12m": 8.81
+            "dy_12m": 8.84
         },
         "KEVE11": {
             "preco": 525.0,
@@ -717,44 +717,44 @@
             "dy_12m": 132.97
         },
         "EXES11": {
-            "preco": 9.53,
+            "preco": 9.5,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.13,
             "dividendos_12m": 1.56,
-            "dy_12m": 16.37
+            "dy_12m": 16.42
         },
         "FLCR11": {
-            "preco": 89.71,
+            "preco": 88.81,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 1.05,
             "dividendos_12m": 13.1,
-            "dy_12m": 14.6
+            "dy_12m": 14.75
         },
         "VRTA11": {
-            "preco": 62.58,
+            "preco": 62.1,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.85,
             "dividendos_12m": 10.2,
-            "dy_12m": 16.3
+            "dy_12m": 16.43
         },
         "VRTM11": {
-            "preco": 4.9,
+            "preco": 4.84,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.08,
             "dividendos_12m": 1.07,
-            "dy_12m": 21.84
+            "dy_12m": 22.11
         },
         "FLMA11": {
-            "preco": 149.97,
+            "preco": 148.79,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 1.31,
             "dividendos_12m": 14.29,
-            "dy_12m": 9.53
+            "dy_12m": 9.6
         },
         "EGDB11": {
             "preco": 1325.85,
@@ -773,12 +773,12 @@
             "dy_12m": 4.29
         },
         "EURO11": {
-            "preco": 300.17,
+            "preco": 299.0,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 2.25,
             "dividendos_12m": 26.31,
-            "dy_12m": 8.77
+            "dy_12m": 8.8
         },
         "HYPI11": {
             "preco": 181.5,
@@ -797,44 +797,44 @@
             "dy_12m": 63.2
         },
         "FIIB11": {
-            "preco": 414.15,
+            "preco": 419.0,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 3.6,
             "dividendos_12m": 36.47,
-            "dy_12m": 8.81
+            "dy_12m": 8.7
         },
         "FMOF11": {
-            "preco": 19.0,
+            "preco": 19.97,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 5.0,
             "dividendos_12m": 69.24,
-            "dy_12m": 364.42
+            "dy_12m": 346.72
         },
         "ALMI11": {
-            "preco": 600.0,
+            "preco": 597.51,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 8.331235,
             "dividendos_12m": 49.228489,
-            "dy_12m": 8.2
+            "dy_12m": 8.24
         },
         "KFOF11": {
-            "preco": 72.48,
+            "preco": 71.6,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.8,
             "dividendos_12m": 9.6,
-            "dy_12m": 13.25
+            "dy_12m": 13.41
         },
         "DVFF11": {
-            "preco": 5.11,
+            "preco": 5.01,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.065,
             "dividendos_12m": 1.06,
-            "dy_12m": 20.74
+            "dy_12m": 21.16
         },
         "ANCR11": {
             "preco": 199.44,
@@ -845,28 +845,28 @@
             "dy_12m": 6.29
         },
         "FAED11": {
-            "preco": 151.49,
+            "preco": 150.82,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 1.725938,
             "dividendos_12m": 20.780571,
-            "dy_12m": 13.72
+            "dy_12m": 13.78
         },
         "FCFL11": {
-            "preco": 123.79,
+            "preco": 122.15,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.945,
             "dividendos_12m": 11.112916,
-            "dy_12m": 8.98
+            "dy_12m": 9.1
         },
         "CEOC11": {
-            "preco": 39.42,
+            "preco": 39.13,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.53,
             "dividendos_12m": 5.710822,
-            "dy_12m": 14.49
+            "dy_12m": 14.59
         },
         "FAMB11": {
             "preco": 700.0,
@@ -877,23 +877,23 @@
             "dy_12m": 189.91
         },
         "EDGA11": {
-            "preco": 13.0,
+            "preco": 12.22,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.06,
             "dividendos_12m": 0.817865,
-            "dy_12m": 6.29
+            "dy_12m": 6.69
         },
         "FYTO11": {
-            "preco": 7.12,
+            "preco": 7.14,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.1,
             "dividendos_12m": 1.1991,
-            "dy_12m": 16.84
+            "dy_12m": 16.79
         },
         "HCRI11": {
-            "preco": 275.22,
+            "preco": 275.2,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 2.575,
@@ -901,20 +901,20 @@
             "dy_12m": 11.36
         },
         "NSLU11": {
-            "preco": 185.09,
+            "preco": 185.02,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 1.81,
             "dividendos_12m": 40.238806,
-            "dy_12m": 21.74
+            "dy_12m": 21.75
         },
         "MAXR11": {
-            "preco": 53.46,
+            "preco": 55.08,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.39,
             "dividendos_12m": 4.201288,
-            "dy_12m": 7.86
+            "dy_12m": 7.63
         },
         "PQDP11": {
             "preco": 2328.99,
@@ -933,12 +933,12 @@
             "dy_12m": 17.7
         },
         "RBRI11": {
-            "preco": 150.0,
+            "preco": 138.0,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 21.48,
             "dividendos_12m": 876.595119,
-            "dy_12m": 584.4
+            "dy_12m": 635.21
         },
         "RDIV11": {
             "preco": 86.0,
@@ -949,20 +949,20 @@
             "dy_12m": 1.45
         },
         "RECR11": {
-            "preco": 66.95,
+            "preco": 62.84,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.9432,
             "dividendos_12m": 10.8038,
-            "dy_12m": 16.14
+            "dy_12m": 17.19
         },
         "RECT11": {
-            "preco": 32.03,
+            "preco": 30.88,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.45,
             "dividendos_12m": 5.4,
-            "dy_12m": 16.86
+            "dy_12m": 17.49
         },
         "SHDP11": {
             "preco": 1210.05,
@@ -973,12 +973,12 @@
             "dy_12m": 88.47
         },
         "TRNT11": {
-            "preco": 118.0,
+            "preco": 115.99,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.07,
             "dividendos_12m": 3.4,
-            "dy_12m": 2.88
+            "dy_12m": 2.93
         },
         "APXR11": {
             "preco": 85.0,
@@ -997,36 +997,36 @@
             "dy_12m": 1.13
         },
         "CXAG11": {
-            "preco": 71.25,
+            "preco": 71.48,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.75,
             "dividendos_12m": 9.41,
-            "dy_12m": 13.21
+            "dy_12m": 13.16
         },
         "CXCI11": {
-            "preco": 60.5,
+            "preco": 60.03,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.75,
             "dividendos_12m": 9.15,
-            "dy_12m": 15.12
+            "dy_12m": 15.24
         },
         "CXCE11": {
-            "preco": 40.06,
+            "preco": 39.95,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.499363,
             "dividendos_12m": 5.743595,
-            "dy_12m": 14.34
+            "dy_12m": 14.38
         },
         "CXTL11": {
-            "preco": 361.0,
+            "preco": 364.61,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 2.311603,
             "dividendos_12m": 9.395927,
-            "dy_12m": 2.6
+            "dy_12m": 2.58
         },
         "IDUA11": {
             "preco": 29.06,
@@ -1045,7 +1045,7 @@
             "dy_12m": 7.46
         },
         "EDFO11": {
-            "preco": 124.99,
+            "preco": 125.0,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.8038,
@@ -1061,12 +1061,12 @@
             "dy_12m": 8.94
         },
         "GTWR11": {
-            "preco": 75.42,
+            "preco": 75.1,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.9,
             "dividendos_12m": 10.8,
-            "dy_12m": 14.32
+            "dy_12m": 14.38
         },
         "HBCR11": {
             "preco": 144.0,
@@ -1077,28 +1077,28 @@
             "dy_12m": 11.35
         },
         "HUCG11": {
-            "preco": 76.98,
+            "preco": 76.44,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.64,
             "dividendos_12m": 7.991011,
-            "dy_12m": 10.38
+            "dy_12m": 10.45
         },
         "HUSC11": {
-            "preco": 95.0,
+            "preco": 95.02,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 1.16,
             "dividendos_12m": 17.03,
-            "dy_12m": 17.93
+            "dy_12m": 17.92
         },
         "HOSI11": {
-            "preco": 72.0,
+            "preco": 71.98,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.0331,
             "dividendos_12m": 4.308647,
-            "dy_12m": 5.98
+            "dy_12m": 5.99
         },
         "BLUE11": {
             "preco": 100.0,
@@ -1117,12 +1117,12 @@
             "dy_12m": 91.61
         },
         "MCCI11": {
-            "preco": 88.52,
+            "preco": 86.27,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 1.0,
             "dividendos_12m": 12.0,
-            "dy_12m": 13.56
+            "dy_12m": 13.91
         },
         "WTSP11": {
             "preco": 60.0,
@@ -1141,20 +1141,20 @@
             "dy_12m": 0
         },
         "RBRY11": {
-            "preco": 74.31,
+            "preco": 71.05,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 1.0,
             "dividendos_12m": 12.8,
-            "dy_12m": 17.23
+            "dy_12m": 18.02
         },
         "RBRP11": {
-            "preco": 47.39,
+            "preco": 46.55,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.35,
             "dividendos_12m": 4.55,
-            "dy_12m": 9.6
+            "dy_12m": 9.77
         },
         "FPNG11": {
             "preco": 339.99,
@@ -1181,20 +1181,20 @@
             "dy_12m": 14.96
         },
         "RRES11": {
-            "preco": 10.0,
+            "preco": 8.5,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.17,
             "dividendos_12m": 1.08,
-            "dy_12m": 10.8
+            "dy_12m": 12.71
         },
         "RZTR11": {
-            "preco": 67.0,
+            "preco": 64.35,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.85,
             "dividendos_12m": 11.2,
-            "dy_12m": 16.72
+            "dy_12m": 17.4
         },
         "ROOF11": {
             "preco": 247.97,
@@ -1205,7 +1205,7 @@
             "dy_12m": 126.71
         },
         "HOMS11": {
-            "preco": 138.47,
+            "preco": 138.53,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0,
@@ -1229,12 +1229,12 @@
             "dy_12m": 0
         },
         "SMRE11": {
-            "preco": 56.33,
+            "preco": 56.0,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 1.0,
             "dividendos_12m": 12.158093,
-            "dy_12m": 21.58
+            "dy_12m": 21.71
         },
         "SOFF11": {
             "preco": 94.2,
@@ -1245,12 +1245,12 @@
             "dy_12m": 0
         },
         "TGAR11": {
-            "preco": 29.98,
+            "preco": 29.18,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.48,
             "dividendos_12m": 8.37,
-            "dy_12m": 27.92
+            "dy_12m": 28.68
         },
         "TRCO11": {
             "preco": 10.2,
@@ -1261,7 +1261,7 @@
             "dy_12m": 0.12
         },
         "TRUE11": {
-            "preco": 22.37,
+            "preco": 23.9,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0,
@@ -1269,20 +1269,20 @@
             "dy_12m": 0
         },
         "LVBI11": {
-            "preco": 98.43,
+            "preco": 100.17,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 1.0,
             "dividendos_12m": 9.4,
-            "dy_12m": 9.55
+            "dy_12m": 9.38
         },
         "PVBI11": {
-            "preco": 59.83,
+            "preco": 59.18,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.37,
             "dividendos_12m": 4.83,
-            "dy_12m": 8.07
+            "dy_12m": 8.16
         },
         "VERE11": {
             "preco": 445.76,
@@ -1293,7 +1293,7 @@
             "dy_12m": 10.1
         },
         "FIVN11": {
-            "preco": 2.5,
+            "preco": 2.41,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0,
@@ -1301,12 +1301,12 @@
             "dy_12m": 0
         },
         "VSHO11": {
-            "preco": 71.11,
+            "preco": 72.25,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 1.5,
             "dividendos_12m": 11.03,
-            "dy_12m": 15.51
+            "dy_12m": 15.27
         },
         "BMLT11": {
             "preco": 108.46,
@@ -1317,7 +1317,7 @@
             "dy_12m": 0
         },
         "BSLT11": {
-            "preco": 69.99,
+            "preco": 63.02,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0,
@@ -1333,7 +1333,7 @@
             "dy_12m": 1.83
         },
         "GCDL11": {
-            "preco": 129.13,
+            "preco": 129.83,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0,
@@ -1341,7 +1341,7 @@
             "dy_12m": 0
         },
         "GSRF11": {
-            "preco": 122.36,
+            "preco": 122.61,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0,
@@ -1349,7 +1349,7 @@
             "dy_12m": 0
         },
         "GFDL11": {
-            "preco": 123.46,
+            "preco": 123.74,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.16,
@@ -1357,15 +1357,15 @@
             "dy_12m": 0.13
         },
         "GLPF11": {
-            "preco": 110.41,
+            "preco": 110.54,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.6805,
             "dividendos_12m": 9.7255,
-            "dy_12m": 8.81
+            "dy_12m": 8.8
         },
         "GLCR11": {
-            "preco": 93.45,
+            "preco": 93.5,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.65,
@@ -1373,12 +1373,12 @@
             "dy_12m": 11.18
         },
         "GCRI11": {
-            "preco": 59.8,
+            "preco": 59.59,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.85,
             "dividendos_12m": 10.23,
-            "dy_12m": 17.11
+            "dy_12m": 17.17
         },
         "GCOI11": {
             "preco": 50.74,
@@ -1397,28 +1397,28 @@
             "dy_12m": 0
         },
         "GZIT11": {
-            "preco": 32.21,
+            "preco": 31.33,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.36,
             "dividendos_12m": 5.52,
-            "dy_12m": 17.14
+            "dy_12m": 17.62
         },
         "FIGS11": {
-            "preco": 46.6,
+            "preco": 46.1,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.48,
             "dividendos_12m": 5.78,
-            "dy_12m": 12.4
+            "dy_12m": 12.54
         },
         "GSFI11": {
-            "preco": 10.82,
+            "preco": 10.64,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.11,
             "dividendos_12m": 0.33,
-            "dy_12m": 3.05
+            "dy_12m": 3.1
         },
         "VXXV11": {
             "preco": 825.0,
@@ -1429,12 +1429,12 @@
             "dy_12m": 44.41
         },
         "ABCP11": {
-            "preco": 65.04,
+            "preco": 65.1,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.55,
             "dividendos_12m": 7.0,
-            "dy_12m": 10.76
+            "dy_12m": 10.75
         },
         "GRAV11": {
             "preco": 38.5,
@@ -1453,28 +1453,28 @@
             "dy_12m": 0
         },
         "GAME11": {
-            "preco": 8.2,
+            "preco": 8.0,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.1,
             "dividendos_12m": 1.19,
-            "dy_12m": 14.51
+            "dy_12m": 14.88
         },
         "GARE11": {
-            "preco": 7.93,
+            "preco": 7.8,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.083,
             "dividendos_12m": 0.996,
-            "dy_12m": 12.56
+            "dy_12m": 12.77
         },
         "HABT11": {
-            "preco": 59.05,
+            "preco": 59.29,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.95,
             "dividendos_12m": 11.36,
-            "dy_12m": 19.24
+            "dy_12m": 19.16
         },
         "AERO11": {
             "preco": 100.01,
@@ -1485,15 +1485,15 @@
             "dy_12m": 0
         },
         "HCTR11": {
-            "preco": 9.18,
+            "preco": 9.06,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.22,
             "dividendos_12m": 3.04,
-            "dy_12m": 33.12
+            "dy_12m": 33.55
         },
         "HCST11": {
-            "preco": 38.56,
+            "preco": 31.4,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0,
@@ -1517,20 +1517,20 @@
             "dy_12m": 6.0
         },
         "HGBL11": {
-            "preco": 8.9,
+            "preco": 8.53,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.072,
             "dividendos_12m": 0.876,
-            "dy_12m": 9.84
+            "dy_12m": 10.27
         },
         "HGBS11": {
-            "preco": 17.34,
+            "preco": 17.25,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.17,
             "dividendos_12m": 2.01,
-            "dy_12m": 11.59
+            "dy_12m": 11.65
         },
         "HDEL11": {
             "preco": 3.3,
@@ -1541,12 +1541,12 @@
             "dy_12m": 4443.94
         },
         "FLRP11": {
-            "preco": 19.99,
+            "preco": 19.72,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.15,
             "dividendos_12m": 1.8,
-            "dy_12m": 9.0
+            "dy_12m": 9.13
         },
         "HJCT11": {
             "preco": 130.0,
@@ -1557,20 +1557,20 @@
             "dy_12m": 10.92
         },
         "HLOG11": {
-            "preco": 8.8,
+            "preco": 8.83,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.072,
             "dividendos_12m": 0.955,
-            "dy_12m": 10.85
+            "dy_12m": 10.82
         },
         "HOFC11": {
-            "preco": 28.0,
+            "preco": 29.9,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.21,
             "dividendos_12m": 2.31,
-            "dy_12m": 8.25
+            "dy_12m": 7.73
         },
         "HDOF11": {
             "preco": 75.0,
@@ -1589,12 +1589,12 @@
             "dy_12m": 0
         },
         "HREC11": {
-            "preco": 8.18,
+            "preco": 8.16,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.1,
             "dividendos_12m": 1.09,
-            "dy_12m": 13.33
+            "dy_12m": 13.36
         },
         "SEED11": {
             "preco": 100.53,
@@ -1605,23 +1605,23 @@
             "dy_12m": 11.6
         },
         "HPDP11": {
-            "preco": 89.35,
+            "preco": 89.9,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.61,
             "dividendos_12m": 8.02,
-            "dy_12m": 8.98
+            "dy_12m": 8.92
         },
         "HFOF11": {
-            "preco": 5.39,
+            "preco": 5.33,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.06,
             "dividendos_12m": 0.716,
-            "dy_12m": 13.28
+            "dy_12m": 13.43
         },
         "VGRH11": {
-            "preco": 96.04,
+            "preco": 100.0,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0,
@@ -1637,12 +1637,12 @@
             "dy_12m": 0
         },
         "HGIC11": {
-            "preco": 38.29,
+            "preco": 37.16,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.6,
             "dividendos_12m": 7.6558,
-            "dy_12m": 19.99
+            "dy_12m": 20.6
         },
         "HILG11": {
             "preco": 186.81,
@@ -1653,36 +1653,36 @@
             "dy_12m": 119.02
         },
         "HTMX11": {
-            "preco": 128.8,
+            "preco": 129.0,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 1.2,
             "dividendos_12m": 16.0,
-            "dy_12m": 12.42
+            "dy_12m": 12.4
         },
         "HSAF11": {
-            "preco": 70.66,
+            "preco": 70.57,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.95,
             "dividendos_12m": 11.4,
-            "dy_12m": 16.13
+            "dy_12m": 16.15
         },
         "HSLG11": {
-            "preco": 73.7,
+            "preco": 72.65,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.65,
             "dividendos_12m": 8.64,
-            "dy_12m": 11.72
+            "dy_12m": 11.89
         },
         "HSML11": {
-            "preco": 78.86,
+            "preco": 77.17,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.75,
             "dividendos_12m": 8.76,
-            "dy_12m": 11.11
+            "dy_12m": 11.35
         },
         "HUSI11": {
             "preco": 1199.99,
@@ -1693,12 +1693,12 @@
             "dy_12m": 9.52
         },
         "GRUL11": {
-            "preco": 7.69,
+            "preco": 7.55,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.08,
             "dividendos_12m": 0.96,
-            "dy_12m": 12.48
+            "dy_12m": 12.72
         },
         "ICNE11": {
             "preco": 497.35,
@@ -1725,20 +1725,20 @@
             "dy_12m": 0
         },
         "INHF11": {
-            "preco": 8.26,
+            "preco": 8.0,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.2,
             "dividendos_12m": 0.59,
-            "dy_12m": 7.14
+            "dy_12m": 7.38
         },
         "INLG11": {
-            "preco": 58.63,
+            "preco": 57.2,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.6,
             "dividendos_12m": 7.36,
-            "dy_12m": 12.55
+            "dy_12m": 12.87
         },
         "INRD11": {
             "preco": 72.65,
@@ -1749,20 +1749,20 @@
             "dy_12m": 27.64
         },
         "ITIT11": {
-            "preco": 55.21,
+            "preco": 56.06,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.6,
             "dividendos_12m": 7.4,
-            "dy_12m": 13.4
+            "dy_12m": 13.2
         },
         "IBBP11": {
-            "preco": 7.1,
+            "preco": 6.51,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.075,
             "dividendos_12m": 0.9484,
-            "dy_12m": 13.36
+            "dy_12m": 14.57
         },
         "XPIN11": {
             "preco": 62.04,
@@ -1773,44 +1773,44 @@
             "dy_12m": 16.67
         },
         "IRIM11": {
-            "preco": 57.48,
+            "preco": 54.29,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.75,
             "dividendos_12m": 10.02,
-            "dy_12m": 17.43
+            "dy_12m": 18.46
         },
         "ICDI11": {
-            "preco": 105.0,
+            "preco": 102.0,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 1.02,
             "dividendos_12m": 2.14,
-            "dy_12m": 2.04
+            "dy_12m": 2.1
         },
         "ICRI11": {
-            "preco": 80.56,
+            "preco": 80.09,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 1.05,
             "dividendos_12m": 12.45,
-            "dy_12m": 15.45
+            "dy_12m": 15.55
         },
         "TMPS11": {
-            "preco": 62.22,
+            "preco": 61.8,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.62,
             "dividendos_12m": 27.63,
-            "dy_12m": 44.41
+            "dy_12m": 44.71
         },
         "ITRI11": {
-            "preco": 66.62,
+            "preco": 64.71,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.75,
             "dividendos_12m": 10.3,
-            "dy_12m": 15.46
+            "dy_12m": 15.92
         },
         "JASC11": {
             "preco": 105.0,
@@ -1829,20 +1829,20 @@
             "dy_12m": 8.64
         },
         "JFLL11": {
-            "preco": 42.0,
+            "preco": 42.13,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.15,
             "dividendos_12m": 3.15,
-            "dy_12m": 7.5
+            "dy_12m": 7.48
         },
         "JCCJ11": {
-            "preco": 134.9,
+            "preco": 134.5,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 1.77,
             "dividendos_12m": 21.24,
-            "dy_12m": 15.74
+            "dy_12m": 15.79
         },
         "JPRD11": {
             "preco": 100.0,
@@ -1853,68 +1853,68 @@
             "dy_12m": 0
         },
         "JSAF11": {
-            "preco": 6.37,
+            "preco": 6.3,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.08,
             "dividendos_12m": 0.96,
-            "dy_12m": 15.07
+            "dy_12m": 15.24
         },
         "JSRE11": {
-            "preco": 57.95,
+            "preco": 57.57,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.5,
             "dividendos_12m": 5.86,
-            "dy_12m": 10.11
+            "dy_12m": 10.18
         },
         "JSCR11": {
-            "preco": 7.51,
+            "preco": 7.43,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.08,
             "dividendos_12m": 1.157,
-            "dy_12m": 15.41
+            "dy_12m": 15.57
         },
         "KIVO11": {
-            "preco": 50.95,
+            "preco": 49.35,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.92,
             "dividendos_12m": 10.78,
-            "dy_12m": 21.16
+            "dy_12m": 21.84
         },
         "KCRE11": {
-            "preco": 7.78,
+            "preco": 7.82,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.08,
             "dividendos_12m": 1.13,
-            "dy_12m": 14.52
+            "dy_12m": 14.45
         },
         "KFEN11": {
-            "preco": 829.99,
+            "preco": 850.0,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 10.12,
             "dividendos_12m": 119.84,
-            "dy_12m": 14.44
+            "dy_12m": 14.1
         },
         "KNHF11": {
-            "preco": 84.2,
+            "preco": 83.24,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 1.0,
             "dividendos_12m": 12.0,
-            "dy_12m": 14.25
+            "dy_12m": 14.42
         },
         "KNHY11": {
-            "preco": 90.0,
+            "preco": 89.03,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 1.05,
             "dividendos_12m": 12.32,
-            "dy_12m": 13.69
+            "dy_12m": 13.84
         },
         "KNRE11": {
             "preco": 0.2,
@@ -1925,60 +1925,60 @@
             "dy_12m": 600.52
         },
         "KNIP11": {
-            "preco": 85.86,
+            "preco": 85.15,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 1.0,
             "dividendos_12m": 10.48,
-            "dy_12m": 12.21
+            "dy_12m": 12.31
         },
         "KORE11": {
-            "preco": 63.98,
+            "preco": 63.76,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.6,
             "dividendos_12m": 7.85,
-            "dy_12m": 12.27
+            "dy_12m": 12.31
         },
         "KNRI11": {
-            "preco": 147.1,
+            "preco": 147.54,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 1.1,
             "dividendos_12m": 13.41,
-            "dy_12m": 9.12
+            "dy_12m": 9.09
         },
         "KNCR11": {
-            "preco": 101.95,
+            "preco": 101.38,
             "tipo": "papel",
             "segmento": "cri",
             "ultimo_dividendo": 1.0,
             "dividendos_12m": 13.573713,
-            "dy_12m": 13.31
+            "dy_12m": 13.39
         },
         "KNSC11": {
-            "preco": 8.18,
+            "preco": 7.96,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.08,
             "dividendos_12m": 1.108628,
-            "dy_12m": 13.55
+            "dy_12m": 13.93
         },
         "KNUQ11": {
-            "preco": 94.89,
+            "preco": 93.32,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 1.06,
             "dividendos_12m": 14.182137,
-            "dy_12m": 14.95
+            "dy_12m": 15.2
         },
         "LMAI11": {
-            "preco": 30.88,
+            "preco": 31.0,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.23,
             "dividendos_12m": 3.1,
-            "dy_12m": 10.04
+            "dy_12m": 10.0
         },
         "LPLP11": {
             "preco": 227.4,
@@ -2021,36 +2021,36 @@
             "dy_12m": 65.9
         },
         "LASC11": {
-            "preco": 106.99,
+            "preco": 104.57,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.65,
             "dividendos_12m": 7.99,
-            "dy_12m": 7.47
+            "dy_12m": 7.64
         },
         "LIFE11": {
-            "preco": 5.83,
+            "preco": 5.82,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.115,
             "dividendos_12m": 1.415,
-            "dy_12m": 24.27
+            "dy_12m": 24.31
         },
         "MAGM11": {
-            "preco": 10.0,
+            "preco": 9.89,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.12,
             "dividendos_12m": 1.44,
-            "dy_12m": 14.4
+            "dy_12m": 14.56
         },
         "MANA11": {
-            "preco": 8.02,
+            "preco": 7.97,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.11,
             "dividendos_12m": 1.375,
-            "dy_12m": 17.14
+            "dy_12m": 17.25
         },
         "MMVE11": {
             "preco": 70.0,
@@ -2069,28 +2069,28 @@
             "dy_12m": 9.94
         },
         "MCRE11": {
-            "preco": 6.59,
+            "preco": 6.65,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.1,
             "dividendos_12m": 1.28,
-            "dy_12m": 19.42
+            "dy_12m": 19.25
         },
         "MXRF11": {
-            "preco": 8.67,
+            "preco": 8.55,
             "tipo": "papel",
             "segmento": "cri",
             "ultimo_dividendo": 0.095,
             "dividendos_12m": 1.184536,
-            "dy_12m": 13.66
+            "dy_12m": 13.85
         },
         "MFII11": {
-            "preco": 25.98,
+            "preco": 25.41,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.3,
             "dividendos_12m": 8.46,
-            "dy_12m": 32.56
+            "dy_12m": 33.29
         },
         "MIDW11": {
             "preco": 11.0,
@@ -2109,20 +2109,20 @@
             "dy_12m": 0
         },
         "NEWL11": {
-            "preco": 101.99,
+            "preco": 99.5,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 1.0,
             "dividendos_12m": 12.08,
-            "dy_12m": 11.84
+            "dy_12m": 12.14
         },
         "NEWU11": {
-            "preco": 102.99,
+            "preco": 100.0,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.7,
             "dividendos_12m": 6.559322,
-            "dy_12m": 6.37
+            "dy_12m": 6.56
         },
         "NMKS11": {
             "preco": 2150.0,
@@ -2133,28 +2133,28 @@
             "dy_12m": 0
         },
         "OCRE11": {
-            "preco": 67.0,
+            "preco": 61.01,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.301053,
             "dividendos_12m": 4.543893,
-            "dy_12m": 6.78
+            "dy_12m": 7.45
         },
         "ONDA11": {
-            "preco": 6.5,
+            "preco": 6.29,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.05,
             "dividendos_12m": 1.17,
-            "dy_12m": 18.0
+            "dy_12m": 18.6
         },
         "ARRI11": {
-            "preco": 2.89,
+            "preco": 2.72,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.05,
             "dividendos_12m": 0.82,
-            "dy_12m": 28.37
+            "dy_12m": 30.15
         },
         "OBAL11": {
             "preco": 1847.22,
@@ -2173,12 +2173,12 @@
             "dy_12m": 15.66
         },
         "OUJP11": {
-            "preco": 55.7,
+            "preco": 54.09,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.85,
             "dividendos_12m": 14.48,
-            "dy_12m": 26.0
+            "dy_12m": 26.77
         },
         "OXRL11": {
             "preco": 131.78,
@@ -2213,15 +2213,15 @@
             "dy_12m": 143.03
         },
         "PMIS11": {
-            "preco": 6.85,
+            "preco": 6.76,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.092,
             "dividendos_12m": 1.134,
-            "dy_12m": 16.55
+            "dy_12m": 16.78
         },
         "PQAG11": {
-            "preco": 53.5,
+            "preco": 53.49,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.51,
@@ -2229,20 +2229,20 @@
             "dy_12m": 11.03
         },
         "PATA11": {
-            "preco": 10.0,
+            "preco": 9.95,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.05582,
             "dividendos_12m": 0.94319,
-            "dy_12m": 9.43
+            "dy_12m": 9.48
         },
         "PCIP11": {
-            "preco": 63.9,
+            "preco": 62.0,
             "tipo": null,
             "segmento": null,
-            "ultimo_dividendo": 0.73,
-            "dividendos_12m": 10.22,
-            "dy_12m": 15.99
+            "ultimo_dividendo": 1.0,
+            "dividendos_12m": 10.39,
+            "dy_12m": 16.76
         },
         "RCFF11": {
             "preco": 75.0,
@@ -2253,36 +2253,36 @@
             "dy_12m": 45.94
         },
         "PATC11": {
-            "preco": 34.0,
+            "preco": 32.61,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.09,
             "dividendos_12m": 0.8,
-            "dy_12m": 2.35
+            "dy_12m": 2.45
         },
         "HGRE11": {
-            "preco": 109.55,
+            "preco": 102.7,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.85,
             "dividendos_12m": 11.5,
-            "dy_12m": 10.5
+            "dy_12m": 11.2
         },
         "HGLG11": {
-            "preco": 141.77,
+            "preco": 139.48,
             "tipo": "tijolo",
             "segmento": "logistica",
             "ultimo_dividendo": 1.17,
             "dividendos_12m": 13.55,
-            "dy_12m": 9.56
+            "dy_12m": 9.71
         },
         "PLAG11": {
-            "preco": 60.99,
+            "preco": 59.15,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.68,
             "dividendos_12m": 7.58,
-            "dy_12m": 12.43
+            "dy_12m": 12.81
         },
         "PATL11": {
             "preco": 64.15,
@@ -2293,79 +2293,79 @@
             "dy_12m": 21.5
         },
         "RBRL11": {
-            "preco": 68.93,
+            "preco": 67.08,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.6,
             "dividendos_12m": 7.8,
-            "dy_12m": 11.32
+            "dy_12m": 11.63
         },
         "PMLL11": {
-            "preco": 95.96,
+            "preco": 95.34,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 1.0,
             "dividendos_12m": 11.86,
-            "dy_12m": 12.36
+            "dy_12m": 12.44
         },
         "RBRX11": {
-            "preco": 6.34,
+            "preco": 6.09,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.08,
             "dividendos_12m": 1.07,
-            "dy_12m": 16.88
+            "dy_12m": 17.57
         },
         "HGCR11": {
-            "preco": 86.05,
+            "preco": 84.4,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 1.0,
             "dividendos_12m": 11.7,
-            "dy_12m": 13.6
+            "dy_12m": 13.86
         },
         "VCRR11": {
-            "preco": 51.05,
+            "preco": 50.08,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.44,
             "dividendos_12m": 5.27,
-            "dy_12m": 10.32
+            "dy_12m": 10.52
         },
         "HGRU11": {
-            "preco": 113.92,
+            "preco": 113.53,
             "tipo": "tijolo",
             "segmento": "renda_urbana",
             "ultimo_dividendo": 0.95,
             "dividendos_12m": 11.8958,
-            "dy_12m": 10.44
+            "dy_12m": 10.48
         },
         "PSEC11": {
-            "preco": 43.91,
+            "preco": 41.88,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.6,
-            "dividendos_12m": 7.5,
-            "dy_12m": 17.08
+            "dividendos_12m": 7.4,
+            "dy_12m": 17.67
         },
         "TOPP11": {
-            "preco": 60.55,
+            "preco": 60.4,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.45,
             "dividendos_12m": 9.02,
-            "dy_12m": 14.9
+            "dy_12m": 14.93
         },
         "PEMA11": {
-            "preco": 23.65,
+            "preco": 23.36,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.266304,
             "dividendos_12m": 5.160415,
-            "dy_12m": 21.82
+            "dy_12m": 22.09
         },
         "PMRL11": {
-            "preco": 113.63,
+            "preco": 113.72,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.573,
@@ -2389,12 +2389,12 @@
             "dy_12m": 0
         },
         "PORD11": {
-            "preco": 7.59,
+            "preco": 7.4,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.094,
             "dividendos_12m": 1.1755,
-            "dy_12m": 15.49
+            "dy_12m": 15.89
         },
         "PLRI11": {
             "preco": 5.73,
@@ -2405,12 +2405,12 @@
             "dy_12m": 267.87
         },
         "PRSV11": {
-            "preco": 25.0,
+            "preco": 28.49,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 1.75,
             "dividendos_12m": 1.75,
-            "dy_12m": 7.0
+            "dy_12m": 6.14
         },
         "TSER11": {
             "preco": 108.0,
@@ -2425,8 +2425,8 @@
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 2.1,
-            "dividendos_12m": 24.403511,
-            "dy_12m": 11.73
+            "dividendos_12m": 24.903511,
+            "dy_12m": 11.97
         },
         "RZZV11": {
             "preco": 1050.0,
@@ -2445,28 +2445,28 @@
             "dy_12m": 6.36
         },
         "RZZR11": {
-            "preco": 128.43,
+            "preco": 127.55,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 1.237,
             "dividendos_12m": 14.748,
-            "dy_12m": 11.48
+            "dy_12m": 11.56
         },
         "FIIP11": {
-            "preco": 129.27,
+            "preco": 130.0,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 1.44,
             "dividendos_12m": 16.98,
-            "dy_12m": 13.14
+            "dy_12m": 13.06
         },
         "RBDS11": {
-            "preco": 1.8,
+            "preco": 1.89,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 6.338347,
             "dividendos_12m": 14.830972,
-            "dy_12m": 823.94
+            "dy_12m": 784.71
         },
         "RSPD11": {
             "preco": 673.0,
@@ -2477,12 +2477,12 @@
             "dy_12m": 71.62
         },
         "RBIR11": {
-            "preco": 61.54,
+            "preco": 61.1,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 5.887683,
             "dividendos_12m": 37.574827,
-            "dy_12m": 61.06
+            "dy_12m": 61.5
         },
         "RFOF11": {
             "preco": 64.49,
@@ -2493,12 +2493,12 @@
             "dy_12m": 17.04
         },
         "RBRD11": {
-            "preco": 36.89,
+            "preco": 36.39,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.58,
             "dividendos_12m": 6.77,
-            "dy_12m": 18.35
+            "dy_12m": 18.6
         },
         "RBLG11": {
             "preco": 16.0,
@@ -2541,20 +2541,20 @@
             "dy_12m": 22.42
         },
         "RINV11": {
-            "preco": 96.67,
+            "preco": 95.39,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 1.1,
             "dividendos_12m": 13.524599,
-            "dy_12m": 13.99
+            "dy_12m": 14.18
         },
         "RCRI11": {
-            "preco": 95.5,
+            "preco": 94.5,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 1.1,
             "dividendos_12m": 13.8,
-            "dy_12m": 14.45
+            "dy_12m": 14.6
         },
         "RECD11": {
             "preco": 5.51,
@@ -2565,23 +2565,23 @@
             "dy_12m": 47.57
         },
         "RMBS11": {
-            "preco": 6.75,
+            "preco": 6.7,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.0939,
             "dividendos_12m": 1.1425,
-            "dy_12m": 16.93
+            "dy_12m": 17.05
         },
         "RECM11": {
-            "preco": 5.92,
+            "preco": 5.85,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.0824,
             "dividendos_12m": 1.1774,
-            "dy_12m": 19.89
+            "dy_12m": 20.13
         },
         "RSRV11": {
-            "preco": 107.82,
+            "preco": 107.87,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0,
@@ -2589,20 +2589,20 @@
             "dy_12m": 0
         },
         "RBHG11": {
-            "preco": 54.3,
+            "preco": 53.9,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.75,
             "dividendos_12m": 9.54,
-            "dy_12m": 17.57
+            "dy_12m": 17.7
         },
         "RBHY11": {
-            "preco": 50.44,
+            "preco": 48.24,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.88,
             "dividendos_12m": 12.01,
-            "dy_12m": 23.81
+            "dy_12m": 24.9
         },
         "RBFY11": {
             "preco": 68.99,
@@ -2613,84 +2613,84 @@
             "dy_12m": 1.58
         },
         "RBFM11": {
-            "preco": 8.49,
+            "preco": 8.33,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.108,
             "dividendos_12m": 1.39,
-            "dy_12m": 16.37
+            "dy_12m": 16.69
         },
         "RBOP11": {
-            "preco": 190.0,
+            "preco": 180.0,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 1.45,
             "dividendos_12m": 11.85,
-            "dy_12m": 6.24
+            "dy_12m": 6.58
         },
         "RBIC11": {
-            "preco": 74.25,
+            "preco": 74.15,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 1.2,
             "dividendos_12m": 14.5,
-            "dy_12m": 19.53
+            "dy_12m": 19.55
         },
         "RCRB11": {
-            "preco": 131.09,
+            "preco": 131.32,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 1.3,
             "dividendos_12m": 13.88,
-            "dy_12m": 10.59
+            "dy_12m": 10.57
         },
         "RBRS11": {
-            "preco": 44.99,
+            "preco": 45.97,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.2,
             "dividendos_12m": 1.96,
-            "dy_12m": 4.36
+            "dy_12m": 4.26
         },
         "RBVA11": {
-            "preco": 7.34,
+            "preco": 7.25,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.09,
             "dividendos_12m": 1.08,
-            "dy_12m": 14.71
+            "dy_12m": 14.9
         },
         "RNGO11": {
-            "preco": 55.0,
+            "preco": 56.4,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.52,
             "dividendos_12m": 5.84,
-            "dy_12m": 10.62
+            "dy_12m": 10.35
         },
         "RZAK11": {
-            "preco": 66.92,
+            "preco": 66.22,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 1.05,
             "dividendos_12m": 12.85,
-            "dy_12m": 19.2
+            "dy_12m": 19.41
         },
         "RZAT11": {
-            "preco": 75.11,
+            "preco": 72.51,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 1.0,
             "dividendos_12m": 14.25,
-            "dy_12m": 18.97
+            "dy_12m": 19.65
         },
         "RZLC11": {
-            "preco": 1003.88,
+            "preco": 1004.93,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 10.470932,
             "dividendos_12m": 143.271204,
-            "dy_12m": 14.27
+            "dy_12m": 14.26
         },
         "RJDA11": {
             "preco": 130.0,
@@ -2701,20 +2701,20 @@
             "dy_12m": 0
         },
         "SAPI11": {
-            "preco": 7.63,
+            "preco": 7.31,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.1,
             "dividendos_12m": 1.3978,
-            "dy_12m": 18.32
+            "dy_12m": 19.12
         },
         "SCPF11": {
-            "preco": 2.59,
+            "preco": 2.51,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.04,
             "dividendos_12m": 0.274,
-            "dy_12m": 10.58
+            "dy_12m": 10.92
         },
         "SEQR11": {
             "preco": 55.05,
@@ -2725,12 +2725,12 @@
             "dy_12m": 12.81
         },
         "SHPH11": {
-            "preco": 918.0,
+            "preco": 949.92,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 4.5,
             "dividendos_12m": 64.5,
-            "dy_12m": 7.03
+            "dy_12m": 6.79
         },
         "SHPP11": {
             "preco": 10.86,
@@ -2741,12 +2741,12 @@
             "dy_12m": 5.9
         },
         "WPLZ11": {
-            "preco": 44.0,
+            "preco": 43.5,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.37,
             "dividendos_12m": 4.44,
-            "dy_12m": 10.09
+            "dy_12m": 10.21
         },
         "REIT11": {
             "preco": 48.46,
@@ -2757,12 +2757,12 @@
             "dy_12m": 121.19
         },
         "SJAU11": {
-            "preco": 0.78,
+            "preco": 0.75,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 201.30252,
             "dividendos_12m": 658.59422,
-            "dy_12m": 84435.16
+            "dy_12m": 87812.56
         },
         "SOLR11": {
             "preco": 1051.35,
@@ -2773,12 +2773,12 @@
             "dy_12m": 0
         },
         "SPTW11": {
-            "preco": 21.74,
+            "preco": 21.39,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.45,
             "dividendos_12m": 5.92,
-            "dy_12m": 27.23
+            "dy_12m": 27.68
         },
         "LTMT11": {
             "preco": 93.78,
@@ -2829,12 +2829,12 @@
             "dy_12m": 6.38
         },
         "SPXS11": {
-            "preco": 7.02,
+            "preco": 6.83,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.101,
             "dividendos_12m": 1.178,
-            "dy_12m": 16.78
+            "dy_12m": 17.25
         },
         "STRX11": {
             "preco": 141.96,
@@ -2845,28 +2845,28 @@
             "dy_12m": 0.56
         },
         "SNEL11": {
-            "preco": 6.7,
+            "preco": 6.59,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.1,
             "dividendos_12m": 1.2,
-            "dy_12m": 17.91
+            "dy_12m": 18.21
         },
         "SNME11": {
-            "preco": 8.41,
+            "preco": 8.36,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.1,
             "dividendos_12m": 1.47,
-            "dy_12m": 17.48
+            "dy_12m": 17.58
         },
         "SNCI11": {
-            "preco": 79.43,
+            "preco": 77.34,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 1.0,
             "dividendos_12m": 12.0,
-            "dy_12m": 15.11
+            "dy_12m": 15.52
         },
         "SPMO11": {
             "preco": 120.0,
@@ -2877,28 +2877,28 @@
             "dy_12m": 0
         },
         "TELM11": {
-            "preco": 9.5,
+            "preco": 9.49,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.09,
             "dividendos_12m": 1.676,
-            "dy_12m": 17.64
+            "dy_12m": 17.66
         },
         "TEPP11": {
-            "preco": 6.6,
+            "preco": 6.57,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.068,
             "dividendos_12m": 1.151,
-            "dy_12m": 17.44
+            "dy_12m": 17.52
         },
         "TRBL11": {
-            "preco": 42.2,
+            "preco": 42.69,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.44,
             "dividendos_12m": 9.36,
-            "dy_12m": 22.18
+            "dy_12m": 21.93
         },
         "NAUI11": {
             "preco": 984.0,
@@ -2917,36 +2917,36 @@
             "dy_12m": 0
         },
         "TVRI11": {
-            "preco": 80.49,
+            "preco": 80.16,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 1.05,
             "dividendos_12m": 12.6,
-            "dy_12m": 15.65
+            "dy_12m": 15.72
         },
         "VOTS11": {
-            "preco": 90.0,
+            "preco": 91.98,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 1.2,
             "dividendos_12m": 13.93,
-            "dy_12m": 15.48
+            "dy_12m": 15.14
         },
         "TJKB11": {
-            "preco": 251.0,
+            "preco": 253.74,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 2.9,
             "dividendos_12m": 34.1,
-            "dy_12m": 13.59
+            "dy_12m": 13.44
         },
         "TORD11": {
-            "preco": 0.92,
+            "preco": 0.9,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.01,
             "dividendos_12m": 0.0771,
-            "dy_12m": 8.38
+            "dy_12m": 8.57
         },
         "TSNC11": {
             "preco": 58.9,
@@ -2957,20 +2957,20 @@
             "dy_12m": 30.31
         },
         "TRXY11": {
-            "preco": 6.36,
+            "preco": 6.32,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.11,
             "dividendos_12m": 1.357624,
-            "dy_12m": 21.35
+            "dy_12m": 21.48
         },
         "TRXF11": {
-            "preco": 51.14,
+            "preco": 50.04,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.93,
             "dividendos_12m": 11.8,
-            "dy_12m": 23.07
+            "dy_12m": 23.58
         },
         "TRXB11": {
             "preco": 198.0,
@@ -2981,28 +2981,28 @@
             "dy_12m": 14.09
         },
         "MGHT11": {
-            "preco": 11.35,
+            "preco": 11.5,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.13,
             "dividendos_12m": 5.96,
-            "dy_12m": 52.51
+            "dy_12m": 51.83
         },
         "URHF11": {
-            "preco": 59.3,
+            "preco": 58.0,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 1.0,
             "dividendos_12m": 12.04,
-            "dy_12m": 20.3
+            "dy_12m": 20.76
         },
         "URPR11": {
-            "preco": 15.3,
+            "preco": 14.58,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.3,
             "dividendos_12m": 3.79,
-            "dy_12m": 24.77
+            "dy_12m": 25.99
         },
         "VVCO11": {
             "preco": 10.94,
@@ -3013,20 +3013,20 @@
             "dy_12m": 0
         },
         "VVMR11": {
-            "preco": 77.15,
+            "preco": 82.26,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 5.8,
             "dividendos_12m": 19.91,
-            "dy_12m": 25.81
+            "dy_12m": 24.2
         },
         "VPPR11": {
-            "preco": 26.61,
+            "preco": 26.51,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.07,
             "dividendos_12m": 0.84,
-            "dy_12m": 3.16
+            "dy_12m": 3.17
         },
         "VVDI11": {
             "preco": 10.0,
@@ -3037,36 +3037,36 @@
             "dy_12m": 5.03
         },
         "VVCR11": {
-            "preco": 7.65,
+            "preco": 7.96,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.08,
             "dividendos_12m": 1.227651,
-            "dy_12m": 16.05
+            "dy_12m": 15.42
         },
         "VVRI11": {
-            "preco": 7.58,
+            "preco": 7.5,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.035,
             "dividendos_12m": 0.324992,
-            "dy_12m": 4.29
+            "dy_12m": 4.33
         },
         "VGIR11": {
-            "preco": 8.45,
+            "preco": 7.75,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.119,
             "dividendos_12m": 1.499,
-            "dy_12m": 17.74
+            "dy_12m": 19.34
         },
         "VGIP11": {
-            "preco": 62.76,
+            "preco": 61.25,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.55,
             "dividendos_12m": 10.19,
-            "dy_12m": 16.24
+            "dy_12m": 16.64
         },
         "VGII11": {
             "preco": 64.06,
@@ -3077,20 +3077,20 @@
             "dy_12m": 88.32
         },
         "VGHF11": {
-            "preco": 3.98,
+            "preco": 3.95,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.055,
             "dividendos_12m": 0.775,
-            "dy_12m": 19.47
+            "dy_12m": 19.62
         },
         "VGRI11": {
-            "preco": 5.0,
+            "preco": 4.97,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.075,
             "dividendos_12m": 1.035,
-            "dy_12m": 20.7
+            "dy_12m": 20.82
         },
         "BLMO11": {
             "preco": 95.0,
@@ -3117,92 +3117,92 @@
             "dy_12m": 0
         },
         "VSLH11": {
-            "preco": 1.28,
+            "preco": 1.27,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.02,
             "dividendos_12m": 0.303,
-            "dy_12m": 23.67
+            "dy_12m": 23.86
         },
         "FVPQ11": {
-            "preco": 41.0,
+            "preco": 40.33,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.25,
             "dividendos_12m": 4.75,
-            "dy_12m": 11.59
+            "dy_12m": 11.78
         },
         "VCRI11": {
-            "preco": 6.6,
+            "preco": 6.47,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.09,
             "dividendos_12m": 1.105,
-            "dy_12m": 16.74
+            "dy_12m": 17.08
         },
         "NCRI11": {
-            "preco": 6.44,
+            "preco": 6.4,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.17,
             "dividendos_12m": 1.27,
-            "dy_12m": 19.72
+            "dy_12m": 19.84
         },
         "VTOT11": {
-            "preco": 57.19,
+            "preco": 58.0,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.85,
             "dividendos_12m": 1.7,
-            "dy_12m": 2.97
+            "dy_12m": 2.93
         },
         "VIUR11": {
-            "preco": 2.38,
+            "preco": 2.36,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.262944,
             "dividendos_12m": 1.161644,
-            "dy_12m": 48.81
+            "dy_12m": 49.22
         },
         "VILG11": {
-            "preco": 88.4,
+            "preco": 87.25,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.81,
             "dividendos_12m": 9.73,
-            "dy_12m": 11.01
+            "dy_12m": 11.15
         },
         "VIML11": {
-            "preco": 50.39,
+            "preco": 51.99,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.285245,
             "dividendos_12m": 4.648906,
-            "dy_12m": 9.23
+            "dy_12m": 8.94
         },
         "VINO11": {
-            "preco": 3.92,
+            "preco": 3.86,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.045,
             "dividendos_12m": 0.513,
-            "dy_12m": 13.09
+            "dy_12m": 13.29
         },
         "APTO11": {
-            "preco": 5.9,
+            "preco": 6.3,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.135,
             "dividendos_12m": 1.025,
-            "dy_12m": 17.37
+            "dy_12m": 16.27
         },
         "VISC11": {
-            "preco": 97.51,
+            "preco": 97.61,
             "tipo": "tijolo",
             "segmento": "shopping",
             "ultimo_dividendo": 0.84,
             "dividendos_12m": 10.05,
-            "dy_12m": 10.31
+            "dy_12m": 10.3
         },
         "STYI11": {
             "preco": 1100.0,
@@ -3221,12 +3221,12 @@
             "dy_12m": 42.52
         },
         "WHGR11": {
-            "preco": 7.77,
+            "preco": 7.53,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.1,
             "dividendos_12m": 1.2,
-            "dy_12m": 15.44
+            "dy_12m": 15.94
         },
         "WTXA11": {
             "preco": 1.0,
@@ -3237,52 +3237,52 @@
             "dy_12m": 0
         },
         "XLPR11": {
-            "preco": 71.05,
+            "preco": 68.51,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.389728,
             "dividendos_12m": 7.481698,
-            "dy_12m": 10.53
+            "dy_12m": 10.92
         },
         "XPCM11": {
-            "preco": 6.94,
+            "preco": 6.88,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.019741,
             "dividendos_12m": 0.94756,
-            "dy_12m": 13.65
+            "dy_12m": 13.77
         },
         "XPCI11": {
-            "preco": 73.8,
+            "preco": 73.23,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.85,
             "dividendos_12m": 10.56,
-            "dy_12m": 14.31
+            "dy_12m": 14.42
         },
         "XPLG11": {
-            "preco": 88.19,
+            "preco": 88.07,
             "tipo": "tijolo",
             "segmento": "logistica",
             "ultimo_dividendo": 0.82,
             "dividendos_12m": 9.84,
-            "dy_12m": 11.16
+            "dy_12m": 11.17
         },
         "XPML11": {
-            "preco": 87.56,
+            "preco": 86.44,
             "tipo": "tijolo",
             "segmento": "shopping",
             "ultimo_dividendo": 0.8,
             "dividendos_12m": 10.94968,
-            "dy_12m": 12.51
+            "dy_12m": 12.67
         },
         "XPSF11": {
-            "preco": 5.84,
+            "preco": 5.69,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.07,
             "dividendos_12m": 0.84,
-            "dy_12m": 14.38
+            "dy_12m": 14.76
         },
         "YUFI11": {
             "preco": 15.0,
@@ -3293,36 +3293,36 @@
             "dy_12m": 211.28
         },
         "ZAGH11": {
-            "preco": 6.19,
+            "preco": 5.95,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.05,
             "dividendos_12m": 0.618713,
-            "dy_12m": 10.0
+            "dy_12m": 10.4
         },
         "GGRC11": {
-            "preco": 8.03,
+            "preco": 7.98,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.1,
             "dividendos_12m": 1.2,
-            "dy_12m": 14.94
+            "dy_12m": 15.04
         },
         "ZAVC11": {
-            "preco": 8.95,
+            "preco": 8.96,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.13,
             "dividendos_12m": 1.52,
-            "dy_12m": 16.98
+            "dy_12m": 16.96
         },
         "ZAVI11": {
-            "preco": 8.92,
+            "preco": 8.81,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.11,
             "dividendos_12m": 1.39,
-            "dy_12m": 15.58
+            "dy_12m": 15.78
         },
         "ZIFI11": {
             "preco": 749.99,

@@ -1,12 +1,12 @@
 {
     "versao": 1,
-    "gerado_em": "2026-12-13T02:22:09Z",
+    "gerado_em": "2026-12-13T16:20:28Z",
     "origem": "Yahoo Finance",
     "data_pregao": "2026-12-11",
     "estatisticas": {
         "consultados": 530,
-        "com_cotacao": 415,
-        "sem_cotacao": 115
+        "com_cotacao": 416,
+        "sem_cotacao": 114
     },
     "dados": {
         "ADSH11": {
@@ -611,6 +611,9 @@
         },
         "HPDP11": {
             "preco": 89.9
+        },
+        "HFOF11": {
+            "preco": 5.35
         },
         "VGRH11": {
             "preco": 100.0
@@ -1438,10 +1441,6 @@
         },
         {
             "ticker": "STRY11",
-            "motivo": "Sem dados no Yahoo Finance"
-        },
-        {
-            "ticker": "HFOF11",
             "motivo": "Sem dados no Yahoo Finance"
         },
         {

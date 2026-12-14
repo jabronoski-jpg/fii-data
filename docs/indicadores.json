@@ -1,8 +1,8 @@
 {
     "versao": 1,
-    "gerado_em": "2026-12-13T16:21:26Z",
+    "gerado_em": "2026-12-14T06:37:03Z",
     "origem": "Calculado",
-    "quantidade": 416,
+    "quantidade": 415,
     "dados": {
         "ADSH11": {
             "preco": 10.9,
@@ -1739,14 +1739,6 @@
             "ultimo_dividendo": 0.6,
             "dividendos_12m": 7.36,
             "dy_12m": 12.91
-        },
-        "INRD11": {
-            "preco": 72.65,
-            "tipo": null,
-            "segmento": null,
-            "ultimo_dividendo": 12.412886,
-            "dividendos_12m": 20.082886,
-            "dy_12m": 27.64
         },
         "ITIT11": {
             "preco": 56.06,

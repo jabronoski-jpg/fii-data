@@ -1,8 +1,8 @@
 {
     "versao": 1,
-    "gerado_em": "2026-12-15T22:09:40Z",
+    "gerado_em": "2026-12-16T09:49:24Z",
     "origem": "B3",
-    "quantidade": 530,
+    "quantidade": 531,
     "dados": [
         {
             "codigo": "ADSH",
@@ -2301,6 +2301,12 @@
             "ticker": "TSER11",
             "nome": "FII TISHMAN",
             "razao_social": "PRIME OFFICES FUNDO DE  INVESTIMENTO IMOBILIÁRIO - RESPONSABILIDADE LIMITADA"
+        },
+        {
+            "codigo": "PPFI",
+            "ticker": "PPFI11",
+            "nome": "FII PPFI",
+            "razao_social": "PRIMO FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA"
         },
         {
             "codigo": "FPAB",

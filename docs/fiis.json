@@ -1,8 +1,8 @@
 {
     "versao": 1,
-    "gerado_em": "2026-12-16T19:44:03Z",
+    "gerado_em": "2026-12-17T01:05:58Z",
     "origem": "B3",
-    "quantidade": 531,
+    "quantidade": 533,
     "dados": [
         {
             "codigo": "ADSH",
@@ -225,6 +225,12 @@
             "ticker": "BMLC11",
             "nome": "FII BMBRC LC",
             "razao_social": "BM BRASCAN LAJES CORPORATIVAS FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA"
+        },
+        {
+            "codigo": "GRUB",
+            "ticker": "GRUB11",
+            "nome": "FII GRUB",
+            "razao_social": "BPG LOGÍSTICA I FUNDO DE INVESTIMENTO IMOBILIÁRIO - RESPONSABILIDADE LIMITADA"
         },
         {
             "codigo": "BRSE",
@@ -2727,6 +2733,12 @@
             "ticker": "STRX11",
             "nome": "FII STARX",
             "razao_social": "STARX FUNDO DE INVESTIMENTO IMOBILIÁRIO FII RESPONSABILIDADE LIMITADA"
+        },
+        {
+            "codigo": "SVFI",
+            "ticker": "SVFI11",
+            "nome": "FII SVFI",
+            "razao_social": "STIVALE FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA"
         },
         {
             "codigo": "SURE",

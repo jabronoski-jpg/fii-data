@@ -1,8 +1,8 @@
 {
     "versao": 1,
-    "gerado_em": "2026-12-17T22:46:43Z",
+    "gerado_em": "2026-12-18T01:52:43Z",
     "origem": "B3",
-    "quantidade": 533,
+    "quantidade": 534,
     "dados": [
         {
             "codigo": "ADSH",
@@ -2613,6 +2613,12 @@
             "ticker": "SEQR11",
             "nome": "FII SEQUOIA",
             "razao_social": "SEQUÓIA III RENDA IMOBILIÁRIA FUNDO DE INVESTIMENTO IMOBILIÁRIO - RESPONSABILIDADE LIMITADA"
+        },
+        {
+            "codigo": "SFAM",
+            "ticker": "SFAM11",
+            "nome": "FII SFAM",
+            "razao_social": "SFA MALLS FUNDO DE INVESTIMENTO IMOBILIÁRIO - RESPONSABILIDADE LIMITADA"
         },
         {
             "codigo": "SHPH",

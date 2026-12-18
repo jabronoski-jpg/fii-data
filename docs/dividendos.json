@@ -1,9 +1,9 @@
 {
     "versao": 1,
-    "gerado_em": "2026-12-17T22:48:23Z",
+    "gerado_em": "2026-12-18T01:54:16Z",
     "origem": "Yahoo Finance",
     "estatisticas": {
-        "consultados": 533,
+        "consultados": 534,
         "com_dividendos": 367
     },
     "dados": {
@@ -2153,6 +2153,10 @@
             {
                 "data": "2024-06-03",
                 "valor": 0.85
+            },
+            {
+                "data": "2024-07-01",
+                "valor": 1.0
             },
             {
                 "data": "2026-12-01",
@@ -7368,6 +7372,10 @@
             },
             {
                 "data": "2025-11-10",
+                "valor": 0.192218
+            },
+            {
+                "data": "2025-12-08",
                 "valor": 0.192218
             },
             {

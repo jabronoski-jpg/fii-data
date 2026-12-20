@@ -1,8 +1,8 @@
 {
     "versao": 1,
-    "gerado_em": "2026-12-19T23:16:07Z",
+    "gerado_em": "2026-12-20T01:58:08Z",
     "origem": "Calculado",
-    "quantidade": 417,
+    "quantidade": 414,
     "dados": {
         "ADSH11": {
             "preco": 10.85,
@@ -923,14 +923,6 @@
             "ultimo_dividendo": 9.9,
             "dividendos_12m": 208.725859,
             "dy_12m": 9.22
-        },
-        "RBRR11": {
-            "preco": 63.0,
-            "tipo": "papel",
-            "segmento": "cri",
-            "ultimo_dividendo": 2.203663,
-            "dividendos_12m": 11.153663,
-            "dy_12m": 17.7
         },
         "RBRI11": {
             "preco": 138.0,
@@ -2540,14 +2532,6 @@
             "dividendos_12m": 138.157747,
             "dy_12m": 952.81
         },
-        "RPRI11": {
-            "preco": 68.0,
-            "tipo": null,
-            "segmento": null,
-            "ultimo_dividendo": 4.099054,
-            "dividendos_12m": 15.244054,
-            "dy_12m": 22.42
-        },
         "RINV11": {
             "preco": 94.56,
             "tipo": null,
@@ -3107,14 +3091,6 @@
             "ultimo_dividendo": 0.35,
             "dividendos_12m": 5.46,
             "dy_12m": 5.75
-        },
-        "VCJR11": {
-            "preco": 63.0,
-            "tipo": null,
-            "segmento": null,
-            "ultimo_dividendo": 2.431677,
-            "dividendos_12m": 12.841677,
-            "dy_12m": 20.38
         },
         "VCTH11": {
             "preco": 93.99,

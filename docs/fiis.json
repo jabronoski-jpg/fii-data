@@ -1,8 +1,8 @@
 {
     "versao": 1,
-    "gerado_em": "2026-12-19T23:15:05Z",
+    "gerado_em": "2026-12-20T01:56:51Z",
     "origem": "B3",
-    "quantidade": 534,
+    "quantidade": 531,
     "dados": [
         {
             "codigo": "ADSH",
@@ -891,12 +891,6 @@
             "ticker": "PQDP11",
             "nome": "FII D PEDRO",
             "razao_social": "FUNDO DE INVESTIMENTO IMOBILIÁRIO - FII PARQUE DOM PEDRO SHOPPING CENTER RESPONSABILIDADE LIMITADA"
-        },
-        {
-            "codigo": "RBRR",
-            "ticker": "RBRR11",
-            "nome": "FII RBRR PAX",
-            "razao_social": "FUNDO DE INVESTIMENTO IMOBILIÁRIO - FII PATRIA RENDIMENTO HIGH GRADE RESPONSABILIDADE LIMITADA"
         },
         {
             "codigo": "RBRI",
@@ -2447,12 +2441,6 @@
             "razao_social": "RBR FLAGSHIP II FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA"
         },
         {
-            "codigo": "RPRI",
-            "ticker": "RPRI11",
-            "nome": "FII RBR PR",
-            "razao_social": "RBR PREMIUM RECEBÍVEIS IMOBILIÁRIOS FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA"
-        },
-        {
             "codigo": "TPOS",
             "ticker": "TPOS11",
             "nome": "FII TPOS",
@@ -2991,12 +2979,6 @@
             "ticker": "BLMO11",
             "nome": "FII BLMO VBI",
             "razao_social": "VBI OFFICE FUND II - FUNDO DE INVESTIMENTO IMOBILIÁRIO - RESPONSABILIDADE  LIMITADA"
-        },
-        {
-            "codigo": "VCJR",
-            "ticker": "VCJR11",
-            "nome": "FII VECTIS",
-            "razao_social": "VECTIS JUROS REAL FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA"
         },
         {
             "codigo": "VNSS",

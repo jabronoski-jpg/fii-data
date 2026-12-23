@@ -1,6 +1,6 @@
 {
     "versao": 1,
-    "gerado_em": "2026-12-23T02:56:46Z",
+    "gerado_em": "2026-12-23T09:25:07Z",
     "origem": "Calculado",
     "quantidade": 415,
     "dados": {
@@ -1021,7 +1021,7 @@
             "dy_12m": 14.65
         },
         "CXTL11": {
-            "preco": 384.5,
+            "preco": 384.39,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 2.311603,
@@ -2333,7 +2333,7 @@
             "dy_12m": 13.6
         },
         "STAY11": {
-            "preco": 50.0,
+            "preco": 48.08,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0,
@@ -2565,12 +2565,12 @@
             "dy_12m": 46.89
         },
         "RMBS11": {
-            "preco": 6.25,
+            "preco": 6.3,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.0939,
             "dividendos_12m": 1.1425,
-            "dy_12m": 18.28
+            "dy_12m": 18.13
         },
         "RECM11": {
             "preco": 5.4,
@@ -2632,9 +2632,9 @@
             "preco": 73.15,
             "tipo": null,
             "segmento": null,
-            "ultimo_dividendo": 1.2,
-            "dividendos_12m": 14.5,
-            "dy_12m": 19.82
+            "ultimo_dividendo": 0,
+            "dividendos_12m": 0,
+            "dy_12m": 0
         },
         "RCRB11": {
             "preco": 131.78,
@@ -2741,7 +2741,7 @@
             "dy_12m": 6.06
         },
         "WPLZ11": {
-            "preco": 46.88,
+            "preco": 46.89,
             "tipo": null,
             "segmento": null,
             "ultimo_dividendo": 0.37,

@@ -1,8 +1,8 @@
 {
     "versao": 1,
-    "gerado_em": "2026-12-23T21:46:22Z",
+    "gerado_em": "2026-12-24T01:58:35Z",
     "origem": "Calculado",
-    "quantidade": 415,
+    "quantidade": 416,
     "dados": {
         "ADSH11": {
             "preco": 10.85,
@@ -1787,6 +1787,14 @@
             "ultimo_dividendo": 0.75,
             "dividendos_12m": 9.93,
             "dy_12m": 17.64
+        },
+        "ICDI11": {
+            "preco": 92.0,
+            "tipo": null,
+            "segmento": null,
+            "ultimo_dividendo": 1.02,
+            "dividendos_12m": 2.14,
+            "dy_12m": 2.33
         },
         "ICRI11": {
             "preco": 88.99,

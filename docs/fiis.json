@@ -1,6 +1,6 @@
 {
     "versao": 1,
-    "gerado_em": "2026-12-24T08:09:25Z",
+    "gerado_em": "2026-12-24T15:39:47Z",
     "origem": "B3",
     "quantidade": 531,
     "dados": [
@@ -2225,12 +2225,6 @@
             "razao_social": "PÁTRIA RECEBÍVEIS IMOBILIÁRIOS - FUNDO DE INVESTIMENTO IMOBILIÁRIO - RESPONSABILIDADE LIMITADA"
         },
         {
-            "codigo": "STAY",
-            "ticker": "STAY11",
-            "nome": "FII STAY",
-            "razao_social": "PATRIA RENDA RESIDENCIAL FUNDO DE  INVESTIMENTO IMOBILIÁRIO - RESPONSABILIDADE LIMITADA I FII"
-        },
-        {
             "codigo": "HGRU",
             "ticker": "HGRU11",
             "nome": "FII HGRU PAX",
@@ -2729,6 +2723,12 @@
             "razao_social": "STARX FUNDO DE INVESTIMENTO IMOBILIÁRIO FII RESPONSABILIDADE LIMITADA"
         },
         {
+            "codigo": "STAY",
+            "ticker": "STAY11",
+            "nome": "FII STAY",
+            "razao_social": "STAY FUNDO DE INVESTIMENTO IMOBILIARIO RESPONSABILIDADE LIMITADA"
+        },
+        {
             "codigo": "SVFI",
             "ticker": "SVFI11",
             "nome": "FII SVFI",
@@ -3038,7 +3038,7 @@
             "codigo": "NCRI",
             "ticker": "NCRI11",
             "nome": "FII VINCI CI",
-            "razao_social": "VINCI CRÉDITO IMOBILIÁRIO FUNDO DE INVESTIMENTO IMOBILIÁRIO - RESPONSABILIDADE LIMITADA"
+            "razao_social": "VINCI CRÉDITO IMOBILIÁRIO FUNDO DE INVESTIMENTO IMOBILIÁRIO - RESPONSABILIDADE  LIMITADA"
         },
         {
             "codigo": "VTOT",
@@ -3098,7 +3098,7 @@
             "codigo": "STYI",
             "ticker": "STYI11",
             "nome": "FII STYI",
-            "razao_social": "VISTAS INC FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA"
+            "razao_social": "VISTAS INC FUNDO DE INVESTIMENTO IMOBILIÁRIO  RESPONSABILIDADE LIMITADA"
         },
         {
             "codigo": "SPDE",

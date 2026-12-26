@@ -1,12 +1,12 @@
 {
     "versao": 1,
-    "gerado_em": "2026-12-26T00:22:31Z",
+    "gerado_em": "2026-12-26T06:22:57Z",
     "origem": "Yahoo Finance",
     "data_pregao": "2026-12-23",
     "estatisticas": {
         "consultados": 531,
-        "com_cotacao": 416,
-        "sem_cotacao": 115
+        "com_cotacao": 415,
+        "sem_cotacao": 116
     },
     "dados": {
         "ADSH11": {
@@ -533,9 +533,6 @@
         },
         "GZIT11": {
             "preco": 30.28
-        },
-        "FIGS11": {
-            "preco": 47.07
         },
         "GSFI11": {
             "preco": 11.4
@@ -1421,6 +1418,10 @@
         },
         {
             "ticker": "FIIC11",
+            "motivo": "Sem dados no Yahoo Finance"
+        },
+        {
+            "ticker": "FIGS11",
             "motivo": "Sem dados no Yahoo Finance"
         },
         {

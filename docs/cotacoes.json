@@ -1,12 +1,12 @@
 {
     "versao": 1,
-    "gerado_em": "2026-12-25T20:27:03Z",
+    "gerado_em": "2026-12-26T00:22:31Z",
     "origem": "Yahoo Finance",
     "data_pregao": "2026-12-23",
     "estatisticas": {
         "consultados": 531,
-        "com_cotacao": 415,
-        "sem_cotacao": 116
+        "com_cotacao": 416,
+        "sem_cotacao": 115
     },
     "dados": {
         "ADSH11": {
@@ -1239,6 +1239,9 @@
         "XPSF11": {
             "preco": 5.86
         },
+        "YUFI11": {
+            "preco": 15.0
+        },
         "ZAGH11": {
             "preco": 6.47
         },
@@ -1714,10 +1717,6 @@
         },
         {
             "ticker": "VIOL11",
-            "motivo": "Sem dados no Yahoo Finance"
-        },
-        {
-            "ticker": "YUFI11",
             "motivo": "Sem dados no Yahoo Finance"
         }
     ]

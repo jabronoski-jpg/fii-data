@@ -1,6 +1,6 @@
 {
     "versao": 1,
-    "gerado_em": "2026-12-26T18:22:52Z",
+    "gerado_em": "2026-12-26T22:13:09Z",
     "origem": "Yahoo Finance",
     "data_pregao": "2026-12-23",
     "estatisticas": {
@@ -462,6 +462,9 @@
         "HOMS11": {
             "preco": 139.03
         },
+        "FISC11": {
+            "preco": 60.0
+        },
         "SAIC11": {
             "preco": 34.04
         },
@@ -767,9 +770,6 @@
         },
         "LRDI11": {
             "preco": 180.0
-        },
-        "LASC11": {
-            "preco": 106.99
         },
         "LIFE11": {
             "preco": 5.97
@@ -1413,10 +1413,6 @@
             "motivo": "Sem dados no Yahoo Finance"
         },
         {
-            "ticker": "FISC11",
-            "motivo": "Sem dados no Yahoo Finance"
-        },
-        {
             "ticker": "SPVJ11",
             "motivo": "Sem dados no Yahoo Finance"
         },
@@ -1526,6 +1522,10 @@
         },
         {
             "ticker": "SLDZ11",
+            "motivo": "Sem dados no Yahoo Finance"
+        },
+        {
+            "ticker": "LASC11",
             "motivo": "Sem dados no Yahoo Finance"
         },
         {

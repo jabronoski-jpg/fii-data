@@ -1,12 +1,12 @@
 {
     "versao": 1,
-    "gerado_em": "2026-12-27T01:30:03Z",
+    "gerado_em": "2026-12-27T07:39:26Z",
     "origem": "Yahoo Finance",
     "data_pregao": "2026-12-23",
     "estatisticas": {
         "consultados": 531,
-        "com_cotacao": 415,
-        "sem_cotacao": 116
+        "com_cotacao": 416,
+        "sem_cotacao": 115
     },
     "dados": {
         "ADSH11": {
@@ -987,6 +987,9 @@
         "RBFY11": {
             "preco": 68.99
         },
+        "RBFM11": {
+            "preco": 8.89
+        },
         "RBOP11": {
             "preco": 180.0
         },
@@ -1614,10 +1617,6 @@
         },
         {
             "ticker": "TINF11",
-            "motivo": "Sem dados no Yahoo Finance"
-        },
-        {
-            "ticker": "RBFM11",
             "motivo": "Sem dados no Yahoo Finance"
         },
         {

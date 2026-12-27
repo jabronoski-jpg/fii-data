@@ -1,12 +1,12 @@
 {
     "versao": 1,
-    "gerado_em": "2026-12-27T07:39:26Z",
+    "gerado_em": "2026-12-27T14:48:10Z",
     "origem": "Yahoo Finance",
     "data_pregao": "2026-12-23",
     "estatisticas": {
         "consultados": 531,
-        "com_cotacao": 416,
-        "sem_cotacao": 115
+        "com_cotacao": 421,
+        "sem_cotacao": 110
     },
     "dados": {
         "ADSH11": {
@@ -499,7 +499,7 @@
             "preco": 72.0
         },
         "BMLT11": {
-            "preco": 108.46
+            "preco": 108.0
         },
         "BSLT11": {
             "preco": 64.31
@@ -612,6 +612,9 @@
         "HPDP11": {
             "preco": 86.0
         },
+        "STRY11": {
+            "preco": 95.9
+        },
         "HFOF11": {
             "preco": 5.6
         },
@@ -623,6 +626,9 @@
         },
         "HGIC11": {
             "preco": 37.2
+        },
+        "HIRE11": {
+            "preco": 100.36
         },
         "HILG11": {
             "preco": 186.81
@@ -652,7 +658,7 @@
             "preco": 498.82
         },
         "IMMB11": {
-            "preco": 155.0
+            "preco": 167.0
         },
         "INDE11": {
             "preco": 60.0
@@ -671,6 +677,9 @@
         },
         "IBBP11": {
             "preco": 6.19
+        },
+        "IVBP11": {
+            "preco": 9.42
         },
         "XPIN11": {
             "preco": 62.04
@@ -882,6 +891,9 @@
         "RBRX11": {
             "preco": 6.37
         },
+        "RBRK11": {
+            "preco": 105.51
+        },
         "HGCR11": {
             "preco": 88.87
         },
@@ -920,6 +932,9 @@
         },
         "FPAB11": {
             "preco": 219.94
+        },
+        "QTZD11": {
+            "preco": 10.42
         },
         "RZZV11": {
             "preco": 1050.0
@@ -1440,18 +1455,6 @@
             "motivo": "Sem dados no Yahoo Finance"
         },
         {
-            "ticker": "STRY11",
-            "motivo": "Sem dados no Yahoo Finance"
-        },
-        {
-            "ticker": "HIRE11",
-            "motivo": "Sem dados no Yahoo Finance"
-        },
-        {
-            "ticker": "IVBP11",
-            "motivo": "Sem dados no Yahoo Finance"
-        },
-        {
             "ticker": "ILOG11",
             "motivo": "Sem dados no Yahoo Finance"
         },
@@ -1568,10 +1571,6 @@
             "motivo": "Sem dados no Yahoo Finance"
         },
         {
-            "ticker": "RBRK11",
-            "motivo": "Sem dados no Yahoo Finance"
-        },
-        {
             "ticker": "PCAS11",
             "motivo": "Sem dados no Yahoo Finance"
         },
@@ -1581,10 +1580,6 @@
         },
         {
             "ticker": "PBLV11",
-            "motivo": "Sem dados no Yahoo Finance"
-        },
-        {
-            "ticker": "QTZD11",
             "motivo": "Sem dados no Yahoo Finance"
         },
         {

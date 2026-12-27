@@ -1,6 +1,6 @@
 {
     "versao": 1,
-    "gerado_em": "2026-12-26T22:13:09Z",
+    "gerado_em": "2026-12-27T01:30:03Z",
     "origem": "Yahoo Finance",
     "data_pregao": "2026-12-23",
     "estatisticas": {
@@ -771,6 +771,9 @@
         "LRDI11": {
             "preco": 180.0
         },
+        "LASC11": {
+            "preco": 106.99
+        },
         "LIFE11": {
             "preco": 5.97
         },
@@ -983,9 +986,6 @@
         },
         "RBFY11": {
             "preco": 68.99
-        },
-        "RBFM11": {
-            "preco": 8.89
         },
         "RBOP11": {
             "preco": 180.0
@@ -1525,10 +1525,6 @@
             "motivo": "Sem dados no Yahoo Finance"
         },
         {
-            "ticker": "LASC11",
-            "motivo": "Sem dados no Yahoo Finance"
-        },
-        {
             "ticker": "LOFT11",
             "motivo": "Sem dados no Yahoo Finance"
         },
@@ -1618,6 +1614,10 @@
         },
         {
             "ticker": "TINF11",
+            "motivo": "Sem dados no Yahoo Finance"
+        },
+        {
+            "ticker": "RBFM11",
             "motivo": "Sem dados no Yahoo Finance"
         },
         {

@@ -1,6 +1,6 @@
 {
     "versao": 1,
-    "gerado_em": "2026-12-28T21:11:47Z",
+    "gerado_em": "2026-12-29T03:42:01Z",
     "origem": "Yahoo Finance",
     "estatisticas": {
         "consultados": 531,
@@ -2185,6 +2185,10 @@
             {
                 "data": "2024-11-01",
                 "valor": 0.85
+            },
+            {
+                "data": "2024-12-02",
+                "valor": 0.81
             },
             {
                 "data": "2026-12-01",

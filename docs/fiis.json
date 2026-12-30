@@ -1,6 +1,6 @@
 {
     "versao": 1,
-    "gerado_em": "2026-12-30T07:16:33Z",
+    "gerado_em": "2026-12-30T15:23:15Z",
     "origem": "B3",
     "quantidade": 531,
     "dados": [
@@ -1169,12 +1169,6 @@
             "razao_social": "FUNDO DE INVESTIMENTO IMOBILIÁRIO SOFIA"
         },
         {
-            "codigo": "SPVJ",
-            "ticker": "SPVJ11",
-            "nome": "FII S VAREJO",
-            "razao_social": "FUNDO DE INVESTIMENTO IMOBILIÁRIO SUCCESPAR VAREJO RESPONSABILIDADE LIMITADA"
-        },
-        {
             "codigo": "TGAR",
             "ticker": "TGAR11",
             "nome": "FII TG ATIVO",
@@ -2139,6 +2133,12 @@
             "ticker": "PATA11",
             "nome": "FII PATA",
             "razao_social": "PATAGÔNIA CAPITAL MULTIESTRATÉGIA FUNDO DE INVESTIMENTO IMOBILIÁRIO"
+        },
+        {
+            "codigo": "SPVJ",
+            "ticker": "SPVJ11",
+            "nome": "FII S VAREJO",
+            "razao_social": "PATAGÔNIA DESENVOLVIMENTO FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE  LIMITADA"
         },
         {
             "codigo": "PATB",

@@ -1,6 +1,6 @@
 {
     "versao": 1,
-    "gerado_em": "2026-12-30T21:32:39Z",
+    "gerado_em": "2026-12-31T01:57:34Z",
     "origem": "Calculado",
     "quantidade": 421,
     "dados": {
@@ -2672,9 +2672,9 @@
             "preco": 73.51,
             "tipo": null,
             "segmento": null,
-            "ultimo_dividendo": 1.2,
-            "dividendos_12m": 14.5,
-            "dy_12m": 19.73
+            "ultimo_dividendo": 0,
+            "dividendos_12m": 0,
+            "dy_12m": 0
         },
         "RCRB11": {
             "preco": 131.46,
